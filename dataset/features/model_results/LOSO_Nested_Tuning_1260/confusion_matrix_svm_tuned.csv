@@ -1,0 +1,8 @@
+,anger,disgust,fear,happiness,neutral,sadness,surprise
+anger,60,17,19,23,19,9,33
+disgust,42,19,31,20,36,11,21
+fear,18,11,65,13,24,11,38
+happiness,28,20,14,32,39,15,32
+neutral,22,30,15,14,55,15,29
+sadness,12,31,27,19,34,26,31
+surprise,47,10,39,14,33,5,32

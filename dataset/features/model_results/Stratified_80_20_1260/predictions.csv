@@ -1,0 +1,1009 @@
+filename,speaker_id,gender,sentence_id,actual,predicted,correct,model
+m_9_arfat_sadness_3.wav,arfat,m,S09,sadness,fear,False,SVM
+f_6_fariba_fear_1.wav,fariba,f,S06,fear,disgust,False,SVM
+f_5_wasima_neutral_3.wav,wasima,f,S05,neutral,neutral,True,SVM
+f_7_chaity_neutral_3.wav,chaity,f,S07,neutral,neutral,True,SVM
+f_10_chaity_anger_2.wav,chaity,f,S10,anger,anger,True,SVM
+m_9_arfat_disgust_1.wav,arfat,m,S09,disgust,anger,False,SVM
+f_6_chaity_fear_3.wav,chaity,f,S06,fear,disgust,False,SVM
+m_1_joy_anger_2.wav,joy,m,S01,anger,anger,True,SVM
+m_5_sadikul_happiness_1.wav,sadikul,m,S05,happiness,happiness,True,SVM
+f_5_wasima_disgust_2.wav,wasima,f,S05,disgust,happiness,False,SVM
+f_9_fariba_disgust_3.wav,fariba,f,S09,disgust,neutral,False,SVM
+f_9_fariba_happiness_2.wav,fariba,f,S09,happiness,happiness,True,SVM
+m_5_sadikul_fear_1.wav,sadikul,m,S05,fear,fear,True,SVM
+f_7_chaity_fear_2.wav,chaity,f,S07,fear,surprise,False,SVM
+m_2_joy_sadness_1.wav,joy,m,S02,sadness,sadness,True,SVM
+f_6_chaity_sadness_1.wav,chaity,f,S06,sadness,disgust,False,SVM
+m_1_sadikul_fear_3.wav,sadikul,m,S01,fear,fear,True,SVM
+f_8_fariba_happiness_1.wav,fariba,f,S08,happiness,happiness,True,SVM
+m_3_joy_surprise_2.wav,joy,m,S03,surprise,surprise,True,SVM
+m_3_arfat_disgust_1.wav,arfat,m,S03,disgust,disgust,True,SVM
+m_3_joy_happiness_3.wav,joy,m,S03,happiness,anger,False,SVM
+m_6_joy_fear_3.wav,joy,m,S06,fear,fear,True,SVM
+f_7_fariba_happiness_3.wav,fariba,f,S07,happiness,happiness,True,SVM
+m_3_sadikul_disgust_3.wav,sadikul,m,S03,disgust,disgust,True,SVM
+m_9_arfat_surprise_1.wav,arfat,m,S09,surprise,anger,False,SVM
+m_2_joy_neutral_2.wav,joy,m,S02,neutral,neutral,True,SVM
+m_1_joy_fear_1.wav,joy,m,S01,fear,fear,True,SVM
+f_6_wasima_fear_3.wav,wasima,f,S06,fear,fear,True,SVM
+m_2_sadikul_anger_3.wav,sadikul,m,S02,anger,surprise,False,SVM
+m_5_joy_happiness_2.wav,joy,m,S05,happiness,happiness,True,SVM
+f_3_fariba_fear_2.wav,fariba,f,S03,fear,fear,True,SVM
+m_4_sadikul_anger_3.wav,sadikul,m,S04,anger,anger,True,SVM
+f_3_fariba_neutral_2.wav,fariba,f,S03,neutral,neutral,True,SVM
+m_7_sadikul_neutral_3.wav,sadikul,m,S07,neutral,neutral,True,SVM
+m_8_sadikul_happiness_3.wav,sadikul,m,S08,happiness,happiness,True,SVM
+m_7_sadikul_happiness_3.wav,sadikul,m,S07,happiness,neutral,False,SVM
+m_4_joy_anger_1.wav,joy,m,S04,anger,anger,True,SVM
+f_5_chaity_neutral_2.wav,chaity,f,S05,neutral,disgust,False,SVM
+m_6_sadikul_disgust_2.wav,sadikul,m,S06,disgust,disgust,True,SVM
+f_4_wasima_sadness_2.wav,wasima,f,S04,sadness,surprise,False,SVM
+f_4_fariba_sadness_1.wav,fariba,f,S04,sadness,sadness,True,SVM
+f_8_fariba_neutral_3.wav,fariba,f,S08,neutral,disgust,False,SVM
+f_3_chaity_surprise_2.wav,chaity,f,S03,surprise,surprise,True,SVM
+m_8_joy_disgust_2.wav,joy,m,S08,disgust,disgust,True,SVM
+m_8_sadikul_disgust_1.wav,sadikul,m,S08,disgust,disgust,True,SVM
+f_2_chaity_sadness_3.wav,chaity,f,S02,sadness,sadness,True,SVM
+m_4_joy_anger_2.wav,joy,m,S04,anger,anger,True,SVM
+f_3_fariba_sadness_3.wav,fariba,f,S03,sadness,sadness,True,SVM
+f_3_fariba_surprise_1.wav,fariba,f,S03,surprise,surprise,True,SVM
+m_1_joy_neutral_1.wav,joy,m,S01,neutral,neutral,True,SVM
+f_9_chaity_happiness_3.wav,chaity,f,S09,happiness,anger,False,SVM
+m_4_joy_disgust_1.wav,joy,m,S04,disgust,neutral,False,SVM
+f_6_chaity_neutral_3.wav,chaity,f,S06,neutral,sadness,False,SVM
+f_7_wasima_fear_1.wav,wasima,f,S07,fear,fear,True,SVM
+f_5_chaity_surprise_1.wav,chaity,f,S05,surprise,fear,False,SVM
+m_2_arfat_surprise_3.wav,arfat,m,S02,surprise,anger,False,SVM
+m_9_arfat_disgust_3.wav,arfat,m,S09,disgust,anger,False,SVM
+m_3_joy_anger_2.wav,joy,m,S03,anger,anger,True,SVM
+m_6_arfat_neutral_1.wav,arfat,m,S06,neutral,sadness,False,SVM
+f_5_wasima_disgust_1.wav,wasima,f,S05,disgust,neutral,False,SVM
+m_5_joy_disgust_1.wav,joy,m,S05,disgust,disgust,True,SVM
+m_7_joy_anger_2.wav,joy,m,S07,anger,anger,True,SVM
+f_7_fariba_disgust_3.wav,fariba,f,S07,disgust,disgust,True,SVM
+m_2_sadikul_disgust_2.wav,sadikul,m,S02,disgust,disgust,True,SVM
+f_9_chaity_happiness_2.wav,chaity,f,S09,happiness,happiness,True,SVM
+f_7_chaity_anger_1.wav,chaity,f,S07,anger,happiness,False,SVM
+f_4_chaity_neutral_3.wav,chaity,f,S04,neutral,happiness,False,SVM
+f_2_chaity_happiness_1.wav,chaity,f,S02,happiness,disgust,False,SVM
+f_4_chaity_disgust_3.wav,chaity,f,S04,disgust,anger,False,SVM
+f_8_chaity_anger_3.wav,chaity,f,S08,anger,anger,True,SVM
+f_7_chaity_sadness_3.wav,chaity,f,S07,sadness,sadness,True,SVM
+f_6_fariba_anger_2.wav,fariba,f,S06,anger,anger,True,SVM
+f_8_wasima_disgust_3.wav,wasima,f,S08,disgust,neutral,False,SVM
+f_5_wasima_fear_3.wav,wasima,f,S05,fear,fear,True,SVM
+f_4_fariba_surprise_1.wav,fariba,f,S04,surprise,disgust,False,SVM
+f_9_wasima_anger_2.wav,wasima,f,S09,anger,surprise,False,SVM
+f_6_fariba_surprise_3.wav,fariba,f,S06,surprise,surprise,True,SVM
+f_10_wasima_happiness_3.wav,wasima,f,S10,happiness,neutral,False,SVM
+f_1_fariba_anger_3.wav,fariba,f,S01,anger,happiness,False,SVM
+m_2_arfat_neutral_2.wav,arfat,m,S02,neutral,neutral,True,SVM
+f_9_fariba_fear_2.wav,fariba,f,S09,fear,fear,True,SVM
+m_9_joy_sadness_2.wav,joy,m,S09,sadness,sadness,True,SVM
+m_3_sadikul_fear_2.wav,sadikul,m,S03,fear,fear,True,SVM
+m_4_sadikul_neutral_1.wav,sadikul,m,S04,neutral,neutral,True,SVM
+m_6_arfat_disgust_1.wav,arfat,m,S06,disgust,surprise,False,SVM
+m_9_sadikul_surprise_1.wav,sadikul,m,S09,surprise,surprise,True,SVM
+m_3_joy_happiness_2.wav,joy,m,S03,happiness,happiness,True,SVM
+f_1_chaity_disgust_3.wav,chaity,f,S01,disgust,disgust,True,SVM
+f_4_fariba_happiness_3.wav,fariba,f,S04,happiness,happiness,True,SVM
+m_8_sadikul_anger_3.wav,sadikul,m,S08,anger,anger,True,SVM
+m_1_sadikul_surprise_2.wav,sadikul,m,S01,surprise,surprise,True,SVM
+f_5_wasima_fear_2.wav,wasima,f,S05,fear,fear,True,SVM
+f_3_wasima_sadness_3.wav,wasima,f,S03,sadness,sadness,True,SVM
+m_1_joy_surprise_2.wav,joy,m,S01,surprise,surprise,True,SVM
+f_9_chaity_neutral_2.wav,chaity,f,S09,neutral,neutral,True,SVM
+m_10_sadikul_fear_2.wav,sadikul,m,S10,fear,fear,True,SVM
+f_8_chaity_surprise_2.wav,chaity,f,S08,surprise,happiness,False,SVM
+m_4_arfat_surprise_1.wav,arfat,m,S04,surprise,sadness,False,SVM
+f_8_chaity_neutral_3.wav,chaity,f,S08,neutral,neutral,True,SVM
+f_7_fariba_disgust_2.wav,fariba,f,S07,disgust,disgust,True,SVM
+f_10_chaity_neutral_1.wav,chaity,f,S10,neutral,happiness,False,SVM
+m_9_arfat_fear_3.wav,arfat,m,S09,fear,surprise,False,SVM
+m_9_arfat_sadness_2.wav,arfat,m,S09,sadness,sadness,True,SVM
+m_7_sadikul_disgust_1.wav,sadikul,m,S07,disgust,disgust,True,SVM
+f_5_fariba_neutral_3.wav,fariba,f,S05,neutral,disgust,False,SVM
+m_6_joy_anger_3.wav,joy,m,S06,anger,anger,True,SVM
+m_10_joy_sadness_2.wav,joy,m,S10,sadness,happiness,False,SVM
+f_8_chaity_sadness_3.wav,chaity,f,S08,sadness,fear,False,SVM
+m_4_sadikul_surprise_1.wav,sadikul,m,S04,surprise,surprise,True,SVM
+m_2_arfat_happiness_3.wav,arfat,m,S02,happiness,fear,False,SVM
+m_2_joy_neutral_1.wav,joy,m,S02,neutral,neutral,True,SVM
+f_2_fariba_disgust_3.wav,fariba,f,S02,disgust,disgust,True,SVM
+m_2_sadikul_fear_1.wav,sadikul,m,S02,fear,fear,True,SVM
+f_2_wasima_sadness_2.wav,wasima,f,S02,sadness,sadness,True,SVM
+f_5_wasima_disgust_3.wav,wasima,f,S05,disgust,happiness,False,SVM
+f_5_wasima_happiness_2.wav,wasima,f,S05,happiness,happiness,True,SVM
+m_5_sadikul_happiness_3.wav,sadikul,m,S05,happiness,happiness,True,SVM
+m_5_joy_happiness_3.wav,joy,m,S05,happiness,happiness,True,SVM
+m_4_sadikul_happiness_1.wav,sadikul,m,S04,happiness,happiness,True,SVM
+m_9_arfat_neutral_2.wav,arfat,m,S09,neutral,happiness,False,SVM
+m_5_arfat_sadness_1.wav,arfat,m,S05,sadness,fear,False,SVM
+f_7_chaity_fear_3.wav,chaity,f,S07,fear,happiness,False,SVM
+m_3_arfat_neutral_1.wav,arfat,m,S03,neutral,fear,False,SVM
+m_1_sadikul_anger_2.wav,sadikul,m,S01,anger,surprise,False,SVM
+f_10_chaity_disgust_2.wav,chaity,f,S10,disgust,anger,False,SVM
+f_10_chaity_surprise_1.wav,chaity,f,S10,surprise,anger,False,SVM
+f_5_wasima_happiness_1.wav,wasima,f,S05,happiness,happiness,True,SVM
+m_5_arfat_sadness_2.wav,arfat,m,S05,sadness,disgust,False,SVM
+m_1_arfat_anger_1.wav,arfat,m,S01,anger,anger,True,SVM
+f_5_fariba_anger_1.wav,fariba,f,S05,anger,anger,True,SVM
+f_5_wasima_anger_2.wav,wasima,f,S05,anger,anger,True,SVM
+m_6_joy_sadness_3.wav,joy,m,S06,sadness,happiness,False,SVM
+m_6_sadikul_fear_3.wav,sadikul,m,S06,fear,fear,True,SVM
+f_5_fariba_neutral_2.wav,fariba,f,S05,neutral,disgust,False,SVM
+m_5_joy_surprise_2.wav,joy,m,S05,surprise,surprise,True,SVM
+m_9_joy_anger_1.wav,joy,m,S09,anger,anger,True,SVM
+f_5_fariba_anger_3.wav,fariba,f,S05,anger,anger,True,SVM
+m_1_arfat_fear_2.wav,arfat,m,S01,fear,fear,True,SVM
+m_9_sadikul_neutral_2.wav,sadikul,m,S09,neutral,neutral,True,SVM
+m_6_arfat_happiness_3.wav,arfat,m,S06,happiness,happiness,True,SVM
+f_10_fariba_sadness_1.wav,fariba,f,S10,sadness,fear,False,SVM
+f_1_fariba_fear_3.wav,fariba,f,S01,fear,sadness,False,SVM
+f_4_chaity_disgust_2.wav,chaity,f,S04,disgust,disgust,True,SVM
+m_3_arfat_surprise_3.wav,arfat,m,S03,surprise,fear,False,SVM
+m_2_joy_sadness_2.wav,joy,m,S02,sadness,sadness,True,SVM
+m_5_sadikul_fear_3.wav,sadikul,m,S05,fear,fear,True,SVM
+f_2_fariba_surprise_2.wav,fariba,f,S02,surprise,surprise,True,SVM
+m_3_joy_sadness_1.wav,joy,m,S03,sadness,sadness,True,SVM
+m_2_joy_happiness_2.wav,joy,m,S02,happiness,happiness,True,SVM
+m_10_arfat_neutral_2.wav,arfat,m,S10,neutral,happiness,False,SVM
+m_1_sadikul_anger_3.wav,sadikul,m,S01,anger,surprise,False,SVM
+m_4_sadikul_sadness_2.wav,sadikul,m,S04,sadness,sadness,True,SVM
+f_7_wasima_neutral_3.wav,wasima,f,S07,neutral,neutral,True,SVM
+f_4_fariba_surprise_2.wav,fariba,f,S04,surprise,fear,False,SVM
+f_10_fariba_fear_2.wav,fariba,f,S10,fear,disgust,False,SVM
+f_7_wasima_sadness_1.wav,wasima,f,S07,sadness,sadness,True,SVM
+m_8_arfat_fear_3.wav,arfat,m,S08,fear,surprise,False,SVM
+m_9_arfat_fear_2.wav,arfat,m,S09,fear,fear,True,SVM
+m_2_joy_disgust_2.wav,joy,m,S02,disgust,disgust,True,SVM
+m_2_arfat_happiness_1.wav,arfat,m,S02,happiness,anger,False,SVM
+m_6_sadikul_neutral_1.wav,sadikul,m,S06,neutral,neutral,True,SVM
+m_4_joy_sadness_2.wav,joy,m,S04,sadness,sadness,True,SVM
+f_6_wasima_happiness_2.wav,wasima,f,S06,happiness,happiness,True,SVM
+m_10_sadikul_disgust_2.wav,sadikul,m,S10,disgust,disgust,True,SVM
+f_4_chaity_anger_2.wav,chaity,f,S04,anger,sadness,False,SVM
+f_10_chaity_neutral_3.wav,chaity,f,S10,neutral,happiness,False,SVM
+f_1_chaity_surprise_2.wav,chaity,f,S01,surprise,anger,False,SVM
+m_6_sadikul_sadness_2.wav,sadikul,m,S06,sadness,neutral,False,SVM
+f_5_fariba_fear_1.wav,fariba,f,S05,fear,surprise,False,SVM
+m_5_arfat_surprise_2.wav,arfat,m,S05,surprise,surprise,True,SVM
+m_4_sadikul_sadness_1.wav,sadikul,m,S04,sadness,sadness,True,SVM
+f_8_wasima_sadness_1.wav,wasima,f,S08,sadness,neutral,False,SVM
+f_6_wasima_disgust_2.wav,wasima,f,S06,disgust,neutral,False,SVM
+m_4_sadikul_fear_3.wav,sadikul,m,S04,fear,fear,True,SVM
+f_9_fariba_neutral_1.wav,fariba,f,S09,neutral,neutral,True,SVM
+f_5_chaity_surprise_2.wav,chaity,f,S05,surprise,fear,False,SVM
+m_6_sadikul_happiness_1.wav,sadikul,m,S06,happiness,sadness,False,SVM
+f_2_chaity_fear_2.wav,chaity,f,S02,fear,sadness,False,SVM
+f_4_chaity_happiness_3.wav,chaity,f,S04,happiness,happiness,True,SVM
+f_5_fariba_fear_3.wav,fariba,f,S05,fear,surprise,False,SVM
+m_6_sadikul_anger_2.wav,sadikul,m,S06,anger,anger,True,SVM
+f_6_wasima_sadness_2.wav,wasima,f,S06,sadness,surprise,False,SVM
+m_8_sadikul_sadness_3.wav,sadikul,m,S08,sadness,sadness,True,SVM
+m_1_arfat_surprise_2.wav,arfat,m,S01,surprise,disgust,False,SVM
+m_5_joy_surprise_3.wav,joy,m,S05,surprise,surprise,True,SVM
+m_2_joy_happiness_1.wav,joy,m,S02,happiness,happiness,True,SVM
+m_9_arfat_sadness_1.wav,arfat,m,S09,sadness,fear,False,SVM
+f_4_chaity_neutral_2.wav,chaity,f,S04,neutral,sadness,False,SVM
+f_2_fariba_anger_1.wav,fariba,f,S02,anger,anger,True,SVM
+f_1_wasima_happiness_2.wav,wasima,f,S01,happiness,happiness,True,SVM
+f_7_fariba_surprise_2.wav,fariba,f,S07,surprise,surprise,True,SVM
+f_2_wasima_happiness_1.wav,wasima,f,S02,happiness,happiness,True,SVM
+f_1_chaity_neutral_3.wav,chaity,f,S01,neutral,happiness,False,SVM
+m_3_arfat_sadness_1.wav,arfat,m,S03,sadness,fear,False,SVM
+f_3_wasima_fear_3.wav,wasima,f,S03,fear,surprise,False,SVM
+m_8_arfat_disgust_3.wav,arfat,m,S08,disgust,happiness,False,SVM
+m_7_sadikul_disgust_2.wav,sadikul,m,S07,disgust,disgust,True,SVM
+f_2_chaity_anger_3.wav,chaity,f,S02,anger,sadness,False,SVM
+f_6_fariba_fear_3.wav,fariba,f,S06,fear,surprise,False,SVM
+m_8_joy_sadness_3.wav,joy,m,S08,sadness,sadness,True,SVM
+m_4_sadikul_surprise_2.wav,sadikul,m,S04,surprise,surprise,True,SVM
+m_7_arfat_sadness_3.wav,arfat,m,S07,sadness,fear,False,SVM
+m_9_sadikul_surprise_3.wav,sadikul,m,S09,surprise,disgust,False,SVM
+m_9_sadikul_neutral_1.wav,sadikul,m,S09,neutral,sadness,False,SVM
+f_5_fariba_surprise_3.wav,fariba,f,S05,surprise,surprise,True,SVM
+f_6_chaity_happiness_3.wav,chaity,f,S06,happiness,fear,False,SVM
+m_9_sadikul_anger_3.wav,sadikul,m,S09,anger,anger,True,SVM
+m_5_sadikul_fear_2.wav,sadikul,m,S05,fear,neutral,False,SVM
+m_10_arfat_anger_3.wav,arfat,m,S10,anger,anger,True,SVM
+m_10_joy_sadness_1.wav,joy,m,S10,sadness,sadness,True,SVM
+f_10_wasima_fear_2.wav,wasima,f,S10,fear,disgust,False,SVM
+m_6_sadikul_anger_1.wav,sadikul,m,S06,anger,anger,True,SVM
+m_10_arfat_surprise_2.wav,arfat,m,S10,surprise,surprise,True,SVM
+m_1_arfat_surprise_1.wav,arfat,m,S01,surprise,disgust,False,SVM
+f_4_chaity_surprise_2.wav,chaity,f,S04,surprise,sadness,False,SVM
+m_7_joy_fear_3.wav,joy,m,S07,fear,fear,True,SVM
+m_8_joy_anger_1.wav,joy,m,S08,anger,anger,True,SVM
+m_1_arfat_disgust_2.wav,arfat,m,S01,disgust,disgust,True,SVM
+m_2_sadikul_happiness_3.wav,sadikul,m,S02,happiness,anger,False,SVM
+m_3_joy_disgust_3.wav,joy,m,S03,disgust,disgust,True,SVM
+m_10_joy_disgust_3.wav,joy,m,S10,disgust,disgust,True,SVM
+m_4_arfat_disgust_3.wav,arfat,m,S04,disgust,sadness,False,SVM
+f_3_fariba_sadness_1.wav,fariba,f,S03,sadness,fear,False,SVM
+m_9_sadikul_anger_1.wav,sadikul,m,S09,anger,anger,True,SVM
+m_5_sadikul_neutral_1.wav,sadikul,m,S05,neutral,neutral,True,SVM
+m_3_joy_neutral_3.wav,joy,m,S03,neutral,neutral,True,SVM
+f_9_wasima_anger_1.wav,wasima,f,S09,anger,anger,True,SVM
+f_10_fariba_neutral_1.wav,fariba,f,S10,neutral,fear,False,SVM
+f_6_chaity_anger_1.wav,chaity,f,S06,anger,neutral,False,SVM
+m_8_sadikul_sadness_2.wav,sadikul,m,S08,sadness,sadness,True,SVM
+m_4_arfat_happiness_2.wav,arfat,m,S04,happiness,happiness,True,SVM
+m_4_joy_disgust_2.wav,joy,m,S04,disgust,neutral,False,SVM
+m_6_arfat_disgust_3.wav,arfat,m,S06,disgust,fear,False,SVM
+f_6_fariba_anger_1.wav,fariba,f,S06,anger,anger,True,SVM
+f_10_fariba_sadness_3.wav,fariba,f,S10,sadness,sadness,True,SVM
+f_7_wasima_surprise_3.wav,wasima,f,S07,surprise,fear,False,SVM
+f_3_wasima_neutral_1.wav,wasima,f,S03,neutral,sadness,False,SVM
+f_6_fariba_disgust_2.wav,fariba,f,S06,disgust,disgust,True,SVM
+m_10_sadikul_happiness_3.wav,sadikul,m,S10,happiness,neutral,False,SVM
+f_9_wasima_surprise_3.wav,wasima,f,S09,surprise,surprise,True,SVM
+m_1_arfat_happiness_1.wav,arfat,m,S01,happiness,neutral,False,SVM
+f_10_fariba_fear_3.wav,fariba,f,S10,fear,fear,True,SVM
+f_3_chaity_happiness_1.wav,chaity,f,S03,happiness,disgust,False,SVM
+m_7_arfat_neutral_1.wav,arfat,m,S07,neutral,disgust,False,SVM
+m_10_arfat_fear_2.wav,arfat,m,S10,fear,fear,True,SVM
+m_1_sadikul_surprise_1.wav,sadikul,m,S01,surprise,surprise,True,SVM
+f_4_chaity_surprise_1.wav,chaity,f,S04,surprise,sadness,False,SVM
+m_1_joy_anger_1.wav,joy,m,S01,anger,anger,True,SVM
+m_8_joy_surprise_3.wav,joy,m,S08,surprise,disgust,False,SVM
+f_8_chaity_happiness_3.wav,chaity,f,S08,happiness,disgust,False,SVM
+m_10_joy_neutral_2.wav,joy,m,S10,neutral,neutral,True,SVM
+f_7_wasima_anger_3.wav,wasima,f,S07,anger,anger,True,SVM
+m_9_arfat_sadness_3.wav,arfat,m,S09,sadness,fear,False,Random Forest
+f_6_fariba_fear_1.wav,fariba,f,S06,fear,disgust,False,Random Forest
+f_5_wasima_neutral_3.wav,wasima,f,S05,neutral,neutral,True,Random Forest
+f_7_chaity_neutral_3.wav,chaity,f,S07,neutral,happiness,False,Random Forest
+f_10_chaity_anger_2.wav,chaity,f,S10,anger,anger,True,Random Forest
+m_9_arfat_disgust_1.wav,arfat,m,S09,disgust,neutral,False,Random Forest
+f_6_chaity_fear_3.wav,chaity,f,S06,fear,surprise,False,Random Forest
+m_1_joy_anger_2.wav,joy,m,S01,anger,anger,True,Random Forest
+m_5_sadikul_happiness_1.wav,sadikul,m,S05,happiness,happiness,True,Random Forest
+f_5_wasima_disgust_2.wav,wasima,f,S05,disgust,neutral,False,Random Forest
+f_9_fariba_disgust_3.wav,fariba,f,S09,disgust,anger,False,Random Forest
+f_9_fariba_happiness_2.wav,fariba,f,S09,happiness,happiness,True,Random Forest
+m_5_sadikul_fear_1.wav,sadikul,m,S05,fear,fear,True,Random Forest
+f_7_chaity_fear_2.wav,chaity,f,S07,fear,anger,False,Random Forest
+m_2_joy_sadness_1.wav,joy,m,S02,sadness,sadness,True,Random Forest
+f_6_chaity_sadness_1.wav,chaity,f,S06,sadness,disgust,False,Random Forest
+m_1_sadikul_fear_3.wav,sadikul,m,S01,fear,fear,True,Random Forest
+f_8_fariba_happiness_1.wav,fariba,f,S08,happiness,disgust,False,Random Forest
+m_3_joy_surprise_2.wav,joy,m,S03,surprise,surprise,True,Random Forest
+m_3_arfat_disgust_1.wav,arfat,m,S03,disgust,disgust,True,Random Forest
+m_3_joy_happiness_3.wav,joy,m,S03,happiness,anger,False,Random Forest
+m_6_joy_fear_3.wav,joy,m,S06,fear,fear,True,Random Forest
+f_7_fariba_happiness_3.wav,fariba,f,S07,happiness,happiness,True,Random Forest
+m_3_sadikul_disgust_3.wav,sadikul,m,S03,disgust,disgust,True,Random Forest
+m_9_arfat_surprise_1.wav,arfat,m,S09,surprise,surprise,True,Random Forest
+m_2_joy_neutral_2.wav,joy,m,S02,neutral,neutral,True,Random Forest
+m_1_joy_fear_1.wav,joy,m,S01,fear,fear,True,Random Forest
+f_6_wasima_fear_3.wav,wasima,f,S06,fear,surprise,False,Random Forest
+m_2_sadikul_anger_3.wav,sadikul,m,S02,anger,surprise,False,Random Forest
+m_5_joy_happiness_2.wav,joy,m,S05,happiness,sadness,False,Random Forest
+f_3_fariba_fear_2.wav,fariba,f,S03,fear,fear,True,Random Forest
+m_4_sadikul_anger_3.wav,sadikul,m,S04,anger,anger,True,Random Forest
+f_3_fariba_neutral_2.wav,fariba,f,S03,neutral,neutral,True,Random Forest
+m_7_sadikul_neutral_3.wav,sadikul,m,S07,neutral,neutral,True,Random Forest
+m_8_sadikul_happiness_3.wav,sadikul,m,S08,happiness,neutral,False,Random Forest
+m_7_sadikul_happiness_3.wav,sadikul,m,S07,happiness,neutral,False,Random Forest
+m_4_joy_anger_1.wav,joy,m,S04,anger,anger,True,Random Forest
+f_5_chaity_neutral_2.wav,chaity,f,S05,neutral,neutral,True,Random Forest
+m_6_sadikul_disgust_2.wav,sadikul,m,S06,disgust,disgust,True,Random Forest
+f_4_wasima_sadness_2.wav,wasima,f,S04,sadness,sadness,True,Random Forest
+f_4_fariba_sadness_1.wav,fariba,f,S04,sadness,sadness,True,Random Forest
+f_8_fariba_neutral_3.wav,fariba,f,S08,neutral,neutral,True,Random Forest
+f_3_chaity_surprise_2.wav,chaity,f,S03,surprise,surprise,True,Random Forest
+m_8_joy_disgust_2.wav,joy,m,S08,disgust,disgust,True,Random Forest
+m_8_sadikul_disgust_1.wav,sadikul,m,S08,disgust,disgust,True,Random Forest
+f_2_chaity_sadness_3.wav,chaity,f,S02,sadness,fear,False,Random Forest
+m_4_joy_anger_2.wav,joy,m,S04,anger,anger,True,Random Forest
+f_3_fariba_sadness_3.wav,fariba,f,S03,sadness,sadness,True,Random Forest
+f_3_fariba_surprise_1.wav,fariba,f,S03,surprise,surprise,True,Random Forest
+m_1_joy_neutral_1.wav,joy,m,S01,neutral,neutral,True,Random Forest
+f_9_chaity_happiness_3.wav,chaity,f,S09,happiness,surprise,False,Random Forest
+m_4_joy_disgust_1.wav,joy,m,S04,disgust,disgust,True,Random Forest
+f_6_chaity_neutral_3.wav,chaity,f,S06,neutral,fear,False,Random Forest
+f_7_wasima_fear_1.wav,wasima,f,S07,fear,surprise,False,Random Forest
+f_5_chaity_surprise_1.wav,chaity,f,S05,surprise,fear,False,Random Forest
+m_2_arfat_surprise_3.wav,arfat,m,S02,surprise,anger,False,Random Forest
+m_9_arfat_disgust_3.wav,arfat,m,S09,disgust,anger,False,Random Forest
+m_3_joy_anger_2.wav,joy,m,S03,anger,anger,True,Random Forest
+m_6_arfat_neutral_1.wav,arfat,m,S06,neutral,sadness,False,Random Forest
+f_5_wasima_disgust_1.wav,wasima,f,S05,disgust,neutral,False,Random Forest
+m_5_joy_disgust_1.wav,joy,m,S05,disgust,disgust,True,Random Forest
+m_7_joy_anger_2.wav,joy,m,S07,anger,anger,True,Random Forest
+f_7_fariba_disgust_3.wav,fariba,f,S07,disgust,neutral,False,Random Forest
+m_2_sadikul_disgust_2.wav,sadikul,m,S02,disgust,surprise,False,Random Forest
+f_9_chaity_happiness_2.wav,chaity,f,S09,happiness,happiness,True,Random Forest
+f_7_chaity_anger_1.wav,chaity,f,S07,anger,happiness,False,Random Forest
+f_4_chaity_neutral_3.wav,chaity,f,S04,neutral,happiness,False,Random Forest
+f_2_chaity_happiness_1.wav,chaity,f,S02,happiness,disgust,False,Random Forest
+f_4_chaity_disgust_3.wav,chaity,f,S04,disgust,happiness,False,Random Forest
+f_8_chaity_anger_3.wav,chaity,f,S08,anger,anger,True,Random Forest
+f_7_chaity_sadness_3.wav,chaity,f,S07,sadness,sadness,True,Random Forest
+f_6_fariba_anger_2.wav,fariba,f,S06,anger,anger,True,Random Forest
+f_8_wasima_disgust_3.wav,wasima,f,S08,disgust,neutral,False,Random Forest
+f_5_wasima_fear_3.wav,wasima,f,S05,fear,fear,True,Random Forest
+f_4_fariba_surprise_1.wav,fariba,f,S04,surprise,sadness,False,Random Forest
+f_9_wasima_anger_2.wav,wasima,f,S09,anger,surprise,False,Random Forest
+f_6_fariba_surprise_3.wav,fariba,f,S06,surprise,surprise,True,Random Forest
+f_10_wasima_happiness_3.wav,wasima,f,S10,happiness,happiness,True,Random Forest
+f_1_fariba_anger_3.wav,fariba,f,S01,anger,anger,True,Random Forest
+m_2_arfat_neutral_2.wav,arfat,m,S02,neutral,neutral,True,Random Forest
+f_9_fariba_fear_2.wav,fariba,f,S09,fear,fear,True,Random Forest
+m_9_joy_sadness_2.wav,joy,m,S09,sadness,sadness,True,Random Forest
+m_3_sadikul_fear_2.wav,sadikul,m,S03,fear,fear,True,Random Forest
+m_4_sadikul_neutral_1.wav,sadikul,m,S04,neutral,neutral,True,Random Forest
+m_6_arfat_disgust_1.wav,arfat,m,S06,disgust,surprise,False,Random Forest
+m_9_sadikul_surprise_1.wav,sadikul,m,S09,surprise,surprise,True,Random Forest
+m_3_joy_happiness_2.wav,joy,m,S03,happiness,happiness,True,Random Forest
+f_1_chaity_disgust_3.wav,chaity,f,S01,disgust,disgust,True,Random Forest
+f_4_fariba_happiness_3.wav,fariba,f,S04,happiness,happiness,True,Random Forest
+m_8_sadikul_anger_3.wav,sadikul,m,S08,anger,anger,True,Random Forest
+m_1_sadikul_surprise_2.wav,sadikul,m,S01,surprise,surprise,True,Random Forest
+f_5_wasima_fear_2.wav,wasima,f,S05,fear,fear,True,Random Forest
+f_3_wasima_sadness_3.wav,wasima,f,S03,sadness,sadness,True,Random Forest
+m_1_joy_surprise_2.wav,joy,m,S01,surprise,surprise,True,Random Forest
+f_9_chaity_neutral_2.wav,chaity,f,S09,neutral,neutral,True,Random Forest
+m_10_sadikul_fear_2.wav,sadikul,m,S10,fear,fear,True,Random Forest
+f_8_chaity_surprise_2.wav,chaity,f,S08,surprise,happiness,False,Random Forest
+m_4_arfat_surprise_1.wav,arfat,m,S04,surprise,sadness,False,Random Forest
+f_8_chaity_neutral_3.wav,chaity,f,S08,neutral,neutral,True,Random Forest
+f_7_fariba_disgust_2.wav,fariba,f,S07,disgust,neutral,False,Random Forest
+f_10_chaity_neutral_1.wav,chaity,f,S10,neutral,happiness,False,Random Forest
+m_9_arfat_fear_3.wav,arfat,m,S09,fear,surprise,False,Random Forest
+m_9_arfat_sadness_2.wav,arfat,m,S09,sadness,fear,False,Random Forest
+m_7_sadikul_disgust_1.wav,sadikul,m,S07,disgust,disgust,True,Random Forest
+f_5_fariba_neutral_3.wav,fariba,f,S05,neutral,disgust,False,Random Forest
+m_6_joy_anger_3.wav,joy,m,S06,anger,anger,True,Random Forest
+m_10_joy_sadness_2.wav,joy,m,S10,sadness,happiness,False,Random Forest
+f_8_chaity_sadness_3.wav,chaity,f,S08,sadness,sadness,True,Random Forest
+m_4_sadikul_surprise_1.wav,sadikul,m,S04,surprise,surprise,True,Random Forest
+m_2_arfat_happiness_3.wav,arfat,m,S02,happiness,fear,False,Random Forest
+m_2_joy_neutral_1.wav,joy,m,S02,neutral,neutral,True,Random Forest
+f_2_fariba_disgust_3.wav,fariba,f,S02,disgust,disgust,True,Random Forest
+m_2_sadikul_fear_1.wav,sadikul,m,S02,fear,fear,True,Random Forest
+f_2_wasima_sadness_2.wav,wasima,f,S02,sadness,sadness,True,Random Forest
+f_5_wasima_disgust_3.wav,wasima,f,S05,disgust,neutral,False,Random Forest
+f_5_wasima_happiness_2.wav,wasima,f,S05,happiness,happiness,True,Random Forest
+m_5_sadikul_happiness_3.wav,sadikul,m,S05,happiness,happiness,True,Random Forest
+m_5_joy_happiness_3.wav,joy,m,S05,happiness,sadness,False,Random Forest
+m_4_sadikul_happiness_1.wav,sadikul,m,S04,happiness,happiness,True,Random Forest
+m_9_arfat_neutral_2.wav,arfat,m,S09,neutral,neutral,True,Random Forest
+m_5_arfat_sadness_1.wav,arfat,m,S05,sadness,fear,False,Random Forest
+f_7_chaity_fear_3.wav,chaity,f,S07,fear,happiness,False,Random Forest
+m_3_arfat_neutral_1.wav,arfat,m,S03,neutral,fear,False,Random Forest
+m_1_sadikul_anger_2.wav,sadikul,m,S01,anger,anger,True,Random Forest
+f_10_chaity_disgust_2.wav,chaity,f,S10,disgust,disgust,True,Random Forest
+f_10_chaity_surprise_1.wav,chaity,f,S10,surprise,surprise,True,Random Forest
+f_5_wasima_happiness_1.wav,wasima,f,S05,happiness,anger,False,Random Forest
+m_5_arfat_sadness_2.wav,arfat,m,S05,sadness,fear,False,Random Forest
+m_1_arfat_anger_1.wav,arfat,m,S01,anger,anger,True,Random Forest
+f_5_fariba_anger_1.wav,fariba,f,S05,anger,anger,True,Random Forest
+f_5_wasima_anger_2.wav,wasima,f,S05,anger,anger,True,Random Forest
+m_6_joy_sadness_3.wav,joy,m,S06,sadness,sadness,True,Random Forest
+m_6_sadikul_fear_3.wav,sadikul,m,S06,fear,fear,True,Random Forest
+f_5_fariba_neutral_2.wav,fariba,f,S05,neutral,disgust,False,Random Forest
+m_5_joy_surprise_2.wav,joy,m,S05,surprise,surprise,True,Random Forest
+m_9_joy_anger_1.wav,joy,m,S09,anger,anger,True,Random Forest
+f_5_fariba_anger_3.wav,fariba,f,S05,anger,anger,True,Random Forest
+m_1_arfat_fear_2.wav,arfat,m,S01,fear,neutral,False,Random Forest
+m_9_sadikul_neutral_2.wav,sadikul,m,S09,neutral,neutral,True,Random Forest
+m_6_arfat_happiness_3.wav,arfat,m,S06,happiness,happiness,True,Random Forest
+f_10_fariba_sadness_1.wav,fariba,f,S10,sadness,sadness,True,Random Forest
+f_1_fariba_fear_3.wav,fariba,f,S01,fear,sadness,False,Random Forest
+f_4_chaity_disgust_2.wav,chaity,f,S04,disgust,happiness,False,Random Forest
+m_3_arfat_surprise_3.wav,arfat,m,S03,surprise,neutral,False,Random Forest
+m_2_joy_sadness_2.wav,joy,m,S02,sadness,sadness,True,Random Forest
+m_5_sadikul_fear_3.wav,sadikul,m,S05,fear,fear,True,Random Forest
+f_2_fariba_surprise_2.wav,fariba,f,S02,surprise,surprise,True,Random Forest
+m_3_joy_sadness_1.wav,joy,m,S03,sadness,sadness,True,Random Forest
+m_2_joy_happiness_2.wav,joy,m,S02,happiness,happiness,True,Random Forest
+m_10_arfat_neutral_2.wav,arfat,m,S10,neutral,neutral,True,Random Forest
+m_1_sadikul_anger_3.wav,sadikul,m,S01,anger,surprise,False,Random Forest
+m_4_sadikul_sadness_2.wav,sadikul,m,S04,sadness,sadness,True,Random Forest
+f_7_wasima_neutral_3.wav,wasima,f,S07,neutral,neutral,True,Random Forest
+f_4_fariba_surprise_2.wav,fariba,f,S04,surprise,fear,False,Random Forest
+f_10_fariba_fear_2.wav,fariba,f,S10,fear,disgust,False,Random Forest
+f_7_wasima_sadness_1.wav,wasima,f,S07,sadness,sadness,True,Random Forest
+m_8_arfat_fear_3.wav,arfat,m,S08,fear,sadness,False,Random Forest
+m_9_arfat_fear_2.wav,arfat,m,S09,fear,fear,True,Random Forest
+m_2_joy_disgust_2.wav,joy,m,S02,disgust,disgust,True,Random Forest
+m_2_arfat_happiness_1.wav,arfat,m,S02,happiness,disgust,False,Random Forest
+m_6_sadikul_neutral_1.wav,sadikul,m,S06,neutral,neutral,True,Random Forest
+m_4_joy_sadness_2.wav,joy,m,S04,sadness,sadness,True,Random Forest
+f_6_wasima_happiness_2.wav,wasima,f,S06,happiness,happiness,True,Random Forest
+m_10_sadikul_disgust_2.wav,sadikul,m,S10,disgust,disgust,True,Random Forest
+f_4_chaity_anger_2.wav,chaity,f,S04,anger,anger,True,Random Forest
+f_10_chaity_neutral_3.wav,chaity,f,S10,neutral,fear,False,Random Forest
+f_1_chaity_surprise_2.wav,chaity,f,S01,surprise,happiness,False,Random Forest
+m_6_sadikul_sadness_2.wav,sadikul,m,S06,sadness,sadness,True,Random Forest
+f_5_fariba_fear_1.wav,fariba,f,S05,fear,neutral,False,Random Forest
+m_5_arfat_surprise_2.wav,arfat,m,S05,surprise,surprise,True,Random Forest
+m_4_sadikul_sadness_1.wav,sadikul,m,S04,sadness,sadness,True,Random Forest
+f_8_wasima_sadness_1.wav,wasima,f,S08,sadness,anger,False,Random Forest
+f_6_wasima_disgust_2.wav,wasima,f,S06,disgust,neutral,False,Random Forest
+m_4_sadikul_fear_3.wav,sadikul,m,S04,fear,fear,True,Random Forest
+f_9_fariba_neutral_1.wav,fariba,f,S09,neutral,neutral,True,Random Forest
+f_5_chaity_surprise_2.wav,chaity,f,S05,surprise,surprise,True,Random Forest
+m_6_sadikul_happiness_1.wav,sadikul,m,S06,happiness,happiness,True,Random Forest
+f_2_chaity_fear_2.wav,chaity,f,S02,fear,fear,True,Random Forest
+f_4_chaity_happiness_3.wav,chaity,f,S04,happiness,happiness,True,Random Forest
+f_5_fariba_fear_3.wav,fariba,f,S05,fear,fear,True,Random Forest
+m_6_sadikul_anger_2.wav,sadikul,m,S06,anger,anger,True,Random Forest
+f_6_wasima_sadness_2.wav,wasima,f,S06,sadness,surprise,False,Random Forest
+m_8_sadikul_sadness_3.wav,sadikul,m,S08,sadness,sadness,True,Random Forest
+m_1_arfat_surprise_2.wav,arfat,m,S01,surprise,anger,False,Random Forest
+m_5_joy_surprise_3.wav,joy,m,S05,surprise,surprise,True,Random Forest
+m_2_joy_happiness_1.wav,joy,m,S02,happiness,happiness,True,Random Forest
+m_9_arfat_sadness_1.wav,arfat,m,S09,sadness,fear,False,Random Forest
+f_4_chaity_neutral_2.wav,chaity,f,S04,neutral,sadness,False,Random Forest
+f_2_fariba_anger_1.wav,fariba,f,S02,anger,anger,True,Random Forest
+f_1_wasima_happiness_2.wav,wasima,f,S01,happiness,happiness,True,Random Forest
+f_7_fariba_surprise_2.wav,fariba,f,S07,surprise,surprise,True,Random Forest
+f_2_wasima_happiness_1.wav,wasima,f,S02,happiness,happiness,True,Random Forest
+f_1_chaity_neutral_3.wav,chaity,f,S01,neutral,sadness,False,Random Forest
+m_3_arfat_sadness_1.wav,arfat,m,S03,sadness,fear,False,Random Forest
+f_3_wasima_fear_3.wav,wasima,f,S03,fear,fear,True,Random Forest
+m_8_arfat_disgust_3.wav,arfat,m,S08,disgust,happiness,False,Random Forest
+m_7_sadikul_disgust_2.wav,sadikul,m,S07,disgust,anger,False,Random Forest
+f_2_chaity_anger_3.wav,chaity,f,S02,anger,anger,True,Random Forest
+f_6_fariba_fear_3.wav,fariba,f,S06,fear,surprise,False,Random Forest
+m_8_joy_sadness_3.wav,joy,m,S08,sadness,sadness,True,Random Forest
+m_4_sadikul_surprise_2.wav,sadikul,m,S04,surprise,surprise,True,Random Forest
+m_7_arfat_sadness_3.wav,arfat,m,S07,sadness,sadness,True,Random Forest
+m_9_sadikul_surprise_3.wav,sadikul,m,S09,surprise,surprise,True,Random Forest
+m_9_sadikul_neutral_1.wav,sadikul,m,S09,neutral,sadness,False,Random Forest
+f_5_fariba_surprise_3.wav,fariba,f,S05,surprise,anger,False,Random Forest
+f_6_chaity_happiness_3.wav,chaity,f,S06,happiness,surprise,False,Random Forest
+m_9_sadikul_anger_3.wav,sadikul,m,S09,anger,anger,True,Random Forest
+m_5_sadikul_fear_2.wav,sadikul,m,S05,fear,neutral,False,Random Forest
+m_10_arfat_anger_3.wav,arfat,m,S10,anger,anger,True,Random Forest
+m_10_joy_sadness_1.wav,joy,m,S10,sadness,sadness,True,Random Forest
+f_10_wasima_fear_2.wav,wasima,f,S10,fear,fear,True,Random Forest
+m_6_sadikul_anger_1.wav,sadikul,m,S06,anger,anger,True,Random Forest
+m_10_arfat_surprise_2.wav,arfat,m,S10,surprise,surprise,True,Random Forest
+m_1_arfat_surprise_1.wav,arfat,m,S01,surprise,happiness,False,Random Forest
+f_4_chaity_surprise_2.wav,chaity,f,S04,surprise,surprise,True,Random Forest
+m_7_joy_fear_3.wav,joy,m,S07,fear,fear,True,Random Forest
+m_8_joy_anger_1.wav,joy,m,S08,anger,anger,True,Random Forest
+m_1_arfat_disgust_2.wav,arfat,m,S01,disgust,happiness,False,Random Forest
+m_2_sadikul_happiness_3.wav,sadikul,m,S02,happiness,happiness,True,Random Forest
+m_3_joy_disgust_3.wav,joy,m,S03,disgust,disgust,True,Random Forest
+m_10_joy_disgust_3.wav,joy,m,S10,disgust,disgust,True,Random Forest
+m_4_arfat_disgust_3.wav,arfat,m,S04,disgust,anger,False,Random Forest
+f_3_fariba_sadness_1.wav,fariba,f,S03,sadness,sadness,True,Random Forest
+m_9_sadikul_anger_1.wav,sadikul,m,S09,anger,anger,True,Random Forest
+m_5_sadikul_neutral_1.wav,sadikul,m,S05,neutral,anger,False,Random Forest
+m_3_joy_neutral_3.wav,joy,m,S03,neutral,neutral,True,Random Forest
+f_9_wasima_anger_1.wav,wasima,f,S09,anger,anger,True,Random Forest
+f_10_fariba_neutral_1.wav,fariba,f,S10,neutral,neutral,True,Random Forest
+f_6_chaity_anger_1.wav,chaity,f,S06,anger,anger,True,Random Forest
+m_8_sadikul_sadness_2.wav,sadikul,m,S08,sadness,sadness,True,Random Forest
+m_4_arfat_happiness_2.wav,arfat,m,S04,happiness,happiness,True,Random Forest
+m_4_joy_disgust_2.wav,joy,m,S04,disgust,disgust,True,Random Forest
+m_6_arfat_disgust_3.wav,arfat,m,S06,disgust,fear,False,Random Forest
+f_6_fariba_anger_1.wav,fariba,f,S06,anger,anger,True,Random Forest
+f_10_fariba_sadness_3.wav,fariba,f,S10,sadness,sadness,True,Random Forest
+f_7_wasima_surprise_3.wav,wasima,f,S07,surprise,fear,False,Random Forest
+f_3_wasima_neutral_1.wav,wasima,f,S03,neutral,disgust,False,Random Forest
+f_6_fariba_disgust_2.wav,fariba,f,S06,disgust,happiness,False,Random Forest
+m_10_sadikul_happiness_3.wav,sadikul,m,S10,happiness,neutral,False,Random Forest
+f_9_wasima_surprise_3.wav,wasima,f,S09,surprise,surprise,True,Random Forest
+m_1_arfat_happiness_1.wav,arfat,m,S01,happiness,happiness,True,Random Forest
+f_10_fariba_fear_3.wav,fariba,f,S10,fear,fear,True,Random Forest
+f_3_chaity_happiness_1.wav,chaity,f,S03,happiness,happiness,True,Random Forest
+m_7_arfat_neutral_1.wav,arfat,m,S07,neutral,neutral,True,Random Forest
+m_10_arfat_fear_2.wav,arfat,m,S10,fear,fear,True,Random Forest
+m_1_sadikul_surprise_1.wav,sadikul,m,S01,surprise,surprise,True,Random Forest
+f_4_chaity_surprise_1.wav,chaity,f,S04,surprise,surprise,True,Random Forest
+m_1_joy_anger_1.wav,joy,m,S01,anger,anger,True,Random Forest
+m_8_joy_surprise_3.wav,joy,m,S08,surprise,surprise,True,Random Forest
+f_8_chaity_happiness_3.wav,chaity,f,S08,happiness,happiness,True,Random Forest
+m_10_joy_neutral_2.wav,joy,m,S10,neutral,neutral,True,Random Forest
+f_7_wasima_anger_3.wav,wasima,f,S07,anger,anger,True,Random Forest
+m_9_arfat_sadness_3.wav,arfat,m,S09,sadness,surprise,False,Dummy Uniform
+f_6_fariba_fear_1.wav,fariba,f,S06,fear,happiness,False,Dummy Uniform
+f_5_wasima_neutral_3.wav,wasima,f,S05,neutral,neutral,True,Dummy Uniform
+f_7_chaity_neutral_3.wav,chaity,f,S07,neutral,surprise,False,Dummy Uniform
+f_10_chaity_anger_2.wav,chaity,f,S10,anger,fear,False,Dummy Uniform
+m_9_arfat_disgust_1.wav,arfat,m,S09,disgust,neutral,False,Dummy Uniform
+f_6_chaity_fear_3.wav,chaity,f,S06,fear,neutral,False,Dummy Uniform
+m_1_joy_anger_2.wav,joy,m,S01,anger,surprise,False,Dummy Uniform
+m_5_sadikul_happiness_1.wav,sadikul,m,S05,happiness,disgust,False,Dummy Uniform
+f_5_wasima_disgust_2.wav,wasima,f,S05,disgust,fear,False,Dummy Uniform
+f_9_fariba_disgust_3.wav,fariba,f,S09,disgust,surprise,False,Dummy Uniform
+f_9_fariba_happiness_2.wav,fariba,f,S09,happiness,fear,False,Dummy Uniform
+m_5_sadikul_fear_1.wav,sadikul,m,S05,fear,fear,True,Dummy Uniform
+f_7_chaity_fear_2.wav,chaity,f,S07,fear,neutral,False,Dummy Uniform
+m_2_joy_sadness_1.wav,joy,m,S02,sadness,happiness,False,Dummy Uniform
+f_6_chaity_sadness_1.wav,chaity,f,S06,sadness,fear,False,Dummy Uniform
+m_1_sadikul_fear_3.wav,sadikul,m,S01,fear,sadness,False,Dummy Uniform
+f_8_fariba_happiness_1.wav,fariba,f,S08,happiness,neutral,False,Dummy Uniform
+m_3_joy_surprise_2.wav,joy,m,S03,surprise,disgust,False,Dummy Uniform
+m_3_arfat_disgust_1.wav,arfat,m,S03,disgust,happiness,False,Dummy Uniform
+m_3_joy_happiness_3.wav,joy,m,S03,happiness,sadness,False,Dummy Uniform
+m_6_joy_fear_3.wav,joy,m,S06,fear,sadness,False,Dummy Uniform
+f_7_fariba_happiness_3.wav,fariba,f,S07,happiness,disgust,False,Dummy Uniform
+m_3_sadikul_disgust_3.wav,sadikul,m,S03,disgust,happiness,False,Dummy Uniform
+m_9_arfat_surprise_1.wav,arfat,m,S09,surprise,neutral,False,Dummy Uniform
+m_2_joy_neutral_2.wav,joy,m,S02,neutral,anger,False,Dummy Uniform
+m_1_joy_fear_1.wav,joy,m,S01,fear,happiness,False,Dummy Uniform
+f_6_wasima_fear_3.wav,wasima,f,S06,fear,disgust,False,Dummy Uniform
+m_2_sadikul_anger_3.wav,sadikul,m,S02,anger,sadness,False,Dummy Uniform
+m_5_joy_happiness_2.wav,joy,m,S05,happiness,neutral,False,Dummy Uniform
+f_3_fariba_fear_2.wav,fariba,f,S03,fear,happiness,False,Dummy Uniform
+m_4_sadikul_anger_3.wav,sadikul,m,S04,anger,anger,True,Dummy Uniform
+f_3_fariba_neutral_2.wav,fariba,f,S03,neutral,anger,False,Dummy Uniform
+m_7_sadikul_neutral_3.wav,sadikul,m,S07,neutral,fear,False,Dummy Uniform
+m_8_sadikul_happiness_3.wav,sadikul,m,S08,happiness,fear,False,Dummy Uniform
+m_7_sadikul_happiness_3.wav,sadikul,m,S07,happiness,surprise,False,Dummy Uniform
+m_4_joy_anger_1.wav,joy,m,S04,anger,disgust,False,Dummy Uniform
+f_5_chaity_neutral_2.wav,chaity,f,S05,neutral,happiness,False,Dummy Uniform
+m_6_sadikul_disgust_2.wav,sadikul,m,S06,disgust,happiness,False,Dummy Uniform
+f_4_wasima_sadness_2.wav,wasima,f,S04,sadness,surprise,False,Dummy Uniform
+f_4_fariba_sadness_1.wav,fariba,f,S04,sadness,sadness,True,Dummy Uniform
+f_8_fariba_neutral_3.wav,fariba,f,S08,neutral,sadness,False,Dummy Uniform
+f_3_chaity_surprise_2.wav,chaity,f,S03,surprise,surprise,True,Dummy Uniform
+m_8_joy_disgust_2.wav,joy,m,S08,disgust,sadness,False,Dummy Uniform
+m_8_sadikul_disgust_1.wav,sadikul,m,S08,disgust,fear,False,Dummy Uniform
+f_2_chaity_sadness_3.wav,chaity,f,S02,sadness,happiness,False,Dummy Uniform
+m_4_joy_anger_2.wav,joy,m,S04,anger,surprise,False,Dummy Uniform
+f_3_fariba_sadness_3.wav,fariba,f,S03,sadness,happiness,False,Dummy Uniform
+f_3_fariba_surprise_1.wav,fariba,f,S03,surprise,anger,False,Dummy Uniform
+m_1_joy_neutral_1.wav,joy,m,S01,neutral,fear,False,Dummy Uniform
+f_9_chaity_happiness_3.wav,chaity,f,S09,happiness,neutral,False,Dummy Uniform
+m_4_joy_disgust_1.wav,joy,m,S04,disgust,fear,False,Dummy Uniform
+f_6_chaity_neutral_3.wav,chaity,f,S06,neutral,surprise,False,Dummy Uniform
+f_7_wasima_fear_1.wav,wasima,f,S07,fear,neutral,False,Dummy Uniform
+f_5_chaity_surprise_1.wav,chaity,f,S05,surprise,anger,False,Dummy Uniform
+m_2_arfat_surprise_3.wav,arfat,m,S02,surprise,surprise,True,Dummy Uniform
+m_9_arfat_disgust_3.wav,arfat,m,S09,disgust,disgust,True,Dummy Uniform
+m_3_joy_anger_2.wav,joy,m,S03,anger,happiness,False,Dummy Uniform
+m_6_arfat_neutral_1.wav,arfat,m,S06,neutral,anger,False,Dummy Uniform
+f_5_wasima_disgust_1.wav,wasima,f,S05,disgust,happiness,False,Dummy Uniform
+m_5_joy_disgust_1.wav,joy,m,S05,disgust,sadness,False,Dummy Uniform
+m_7_joy_anger_2.wav,joy,m,S07,anger,disgust,False,Dummy Uniform
+f_7_fariba_disgust_3.wav,fariba,f,S07,disgust,disgust,True,Dummy Uniform
+m_2_sadikul_disgust_2.wav,sadikul,m,S02,disgust,anger,False,Dummy Uniform
+f_9_chaity_happiness_2.wav,chaity,f,S09,happiness,disgust,False,Dummy Uniform
+f_7_chaity_anger_1.wav,chaity,f,S07,anger,neutral,False,Dummy Uniform
+f_4_chaity_neutral_3.wav,chaity,f,S04,neutral,disgust,False,Dummy Uniform
+f_2_chaity_happiness_1.wav,chaity,f,S02,happiness,happiness,True,Dummy Uniform
+f_4_chaity_disgust_3.wav,chaity,f,S04,disgust,happiness,False,Dummy Uniform
+f_8_chaity_anger_3.wav,chaity,f,S08,anger,surprise,False,Dummy Uniform
+f_7_chaity_sadness_3.wav,chaity,f,S07,sadness,happiness,False,Dummy Uniform
+f_6_fariba_anger_2.wav,fariba,f,S06,anger,surprise,False,Dummy Uniform
+f_8_wasima_disgust_3.wav,wasima,f,S08,disgust,happiness,False,Dummy Uniform
+f_5_wasima_fear_3.wav,wasima,f,S05,fear,neutral,False,Dummy Uniform
+f_4_fariba_surprise_1.wav,fariba,f,S04,surprise,surprise,True,Dummy Uniform
+f_9_wasima_anger_2.wav,wasima,f,S09,anger,fear,False,Dummy Uniform
+f_6_fariba_surprise_3.wav,fariba,f,S06,surprise,sadness,False,Dummy Uniform
+f_10_wasima_happiness_3.wav,wasima,f,S10,happiness,anger,False,Dummy Uniform
+f_1_fariba_anger_3.wav,fariba,f,S01,anger,happiness,False,Dummy Uniform
+m_2_arfat_neutral_2.wav,arfat,m,S02,neutral,disgust,False,Dummy Uniform
+f_9_fariba_fear_2.wav,fariba,f,S09,fear,happiness,False,Dummy Uniform
+m_9_joy_sadness_2.wav,joy,m,S09,sadness,disgust,False,Dummy Uniform
+m_3_sadikul_fear_2.wav,sadikul,m,S03,fear,sadness,False,Dummy Uniform
+m_4_sadikul_neutral_1.wav,sadikul,m,S04,neutral,sadness,False,Dummy Uniform
+m_6_arfat_disgust_1.wav,arfat,m,S06,disgust,sadness,False,Dummy Uniform
+m_9_sadikul_surprise_1.wav,sadikul,m,S09,surprise,disgust,False,Dummy Uniform
+m_3_joy_happiness_2.wav,joy,m,S03,happiness,happiness,True,Dummy Uniform
+f_1_chaity_disgust_3.wav,chaity,f,S01,disgust,sadness,False,Dummy Uniform
+f_4_fariba_happiness_3.wav,fariba,f,S04,happiness,neutral,False,Dummy Uniform
+m_8_sadikul_anger_3.wav,sadikul,m,S08,anger,surprise,False,Dummy Uniform
+m_1_sadikul_surprise_2.wav,sadikul,m,S01,surprise,disgust,False,Dummy Uniform
+f_5_wasima_fear_2.wav,wasima,f,S05,fear,disgust,False,Dummy Uniform
+f_3_wasima_sadness_3.wav,wasima,f,S03,sadness,happiness,False,Dummy Uniform
+m_1_joy_surprise_2.wav,joy,m,S01,surprise,disgust,False,Dummy Uniform
+f_9_chaity_neutral_2.wav,chaity,f,S09,neutral,disgust,False,Dummy Uniform
+m_10_sadikul_fear_2.wav,sadikul,m,S10,fear,sadness,False,Dummy Uniform
+f_8_chaity_surprise_2.wav,chaity,f,S08,surprise,happiness,False,Dummy Uniform
+m_4_arfat_surprise_1.wav,arfat,m,S04,surprise,sadness,False,Dummy Uniform
+f_8_chaity_neutral_3.wav,chaity,f,S08,neutral,surprise,False,Dummy Uniform
+f_7_fariba_disgust_2.wav,fariba,f,S07,disgust,surprise,False,Dummy Uniform
+f_10_chaity_neutral_1.wav,chaity,f,S10,neutral,sadness,False,Dummy Uniform
+m_9_arfat_fear_3.wav,arfat,m,S09,fear,surprise,False,Dummy Uniform
+m_9_arfat_sadness_2.wav,arfat,m,S09,sadness,happiness,False,Dummy Uniform
+m_7_sadikul_disgust_1.wav,sadikul,m,S07,disgust,anger,False,Dummy Uniform
+f_5_fariba_neutral_3.wav,fariba,f,S05,neutral,sadness,False,Dummy Uniform
+m_6_joy_anger_3.wav,joy,m,S06,anger,neutral,False,Dummy Uniform
+m_10_joy_sadness_2.wav,joy,m,S10,sadness,neutral,False,Dummy Uniform
+f_8_chaity_sadness_3.wav,chaity,f,S08,sadness,disgust,False,Dummy Uniform
+m_4_sadikul_surprise_1.wav,sadikul,m,S04,surprise,surprise,True,Dummy Uniform
+m_2_arfat_happiness_3.wav,arfat,m,S02,happiness,neutral,False,Dummy Uniform
+m_2_joy_neutral_1.wav,joy,m,S02,neutral,disgust,False,Dummy Uniform
+f_2_fariba_disgust_3.wav,fariba,f,S02,disgust,anger,False,Dummy Uniform
+m_2_sadikul_fear_1.wav,sadikul,m,S02,fear,happiness,False,Dummy Uniform
+f_2_wasima_sadness_2.wav,wasima,f,S02,sadness,happiness,False,Dummy Uniform
+f_5_wasima_disgust_3.wav,wasima,f,S05,disgust,happiness,False,Dummy Uniform
+f_5_wasima_happiness_2.wav,wasima,f,S05,happiness,neutral,False,Dummy Uniform
+m_5_sadikul_happiness_3.wav,sadikul,m,S05,happiness,anger,False,Dummy Uniform
+m_5_joy_happiness_3.wav,joy,m,S05,happiness,neutral,False,Dummy Uniform
+m_4_sadikul_happiness_1.wav,sadikul,m,S04,happiness,surprise,False,Dummy Uniform
+m_9_arfat_neutral_2.wav,arfat,m,S09,neutral,neutral,True,Dummy Uniform
+m_5_arfat_sadness_1.wav,arfat,m,S05,sadness,anger,False,Dummy Uniform
+f_7_chaity_fear_3.wav,chaity,f,S07,fear,anger,False,Dummy Uniform
+m_3_arfat_neutral_1.wav,arfat,m,S03,neutral,surprise,False,Dummy Uniform
+m_1_sadikul_anger_2.wav,sadikul,m,S01,anger,anger,True,Dummy Uniform
+f_10_chaity_disgust_2.wav,chaity,f,S10,disgust,anger,False,Dummy Uniform
+f_10_chaity_surprise_1.wav,chaity,f,S10,surprise,happiness,False,Dummy Uniform
+f_5_wasima_happiness_1.wav,wasima,f,S05,happiness,surprise,False,Dummy Uniform
+m_5_arfat_sadness_2.wav,arfat,m,S05,sadness,fear,False,Dummy Uniform
+m_1_arfat_anger_1.wav,arfat,m,S01,anger,fear,False,Dummy Uniform
+f_5_fariba_anger_1.wav,fariba,f,S05,anger,anger,True,Dummy Uniform
+f_5_wasima_anger_2.wav,wasima,f,S05,anger,fear,False,Dummy Uniform
+m_6_joy_sadness_3.wav,joy,m,S06,sadness,fear,False,Dummy Uniform
+m_6_sadikul_fear_3.wav,sadikul,m,S06,fear,anger,False,Dummy Uniform
+f_5_fariba_neutral_2.wav,fariba,f,S05,neutral,fear,False,Dummy Uniform
+m_5_joy_surprise_2.wav,joy,m,S05,surprise,neutral,False,Dummy Uniform
+m_9_joy_anger_1.wav,joy,m,S09,anger,disgust,False,Dummy Uniform
+f_5_fariba_anger_3.wav,fariba,f,S05,anger,surprise,False,Dummy Uniform
+m_1_arfat_fear_2.wav,arfat,m,S01,fear,disgust,False,Dummy Uniform
+m_9_sadikul_neutral_2.wav,sadikul,m,S09,neutral,anger,False,Dummy Uniform
+m_6_arfat_happiness_3.wav,arfat,m,S06,happiness,happiness,True,Dummy Uniform
+f_10_fariba_sadness_1.wav,fariba,f,S10,sadness,surprise,False,Dummy Uniform
+f_1_fariba_fear_3.wav,fariba,f,S01,fear,anger,False,Dummy Uniform
+f_4_chaity_disgust_2.wav,chaity,f,S04,disgust,happiness,False,Dummy Uniform
+m_3_arfat_surprise_3.wav,arfat,m,S03,surprise,disgust,False,Dummy Uniform
+m_2_joy_sadness_2.wav,joy,m,S02,sadness,anger,False,Dummy Uniform
+m_5_sadikul_fear_3.wav,sadikul,m,S05,fear,surprise,False,Dummy Uniform
+f_2_fariba_surprise_2.wav,fariba,f,S02,surprise,surprise,True,Dummy Uniform
+m_3_joy_sadness_1.wav,joy,m,S03,sadness,sadness,True,Dummy Uniform
+m_2_joy_happiness_2.wav,joy,m,S02,happiness,neutral,False,Dummy Uniform
+m_10_arfat_neutral_2.wav,arfat,m,S10,neutral,fear,False,Dummy Uniform
+m_1_sadikul_anger_3.wav,sadikul,m,S01,anger,happiness,False,Dummy Uniform
+m_4_sadikul_sadness_2.wav,sadikul,m,S04,sadness,sadness,True,Dummy Uniform
+f_7_wasima_neutral_3.wav,wasima,f,S07,neutral,fear,False,Dummy Uniform
+f_4_fariba_surprise_2.wav,fariba,f,S04,surprise,fear,False,Dummy Uniform
+f_10_fariba_fear_2.wav,fariba,f,S10,fear,anger,False,Dummy Uniform
+f_7_wasima_sadness_1.wav,wasima,f,S07,sadness,fear,False,Dummy Uniform
+m_8_arfat_fear_3.wav,arfat,m,S08,fear,neutral,False,Dummy Uniform
+m_9_arfat_fear_2.wav,arfat,m,S09,fear,surprise,False,Dummy Uniform
+m_2_joy_disgust_2.wav,joy,m,S02,disgust,sadness,False,Dummy Uniform
+m_2_arfat_happiness_1.wav,arfat,m,S02,happiness,fear,False,Dummy Uniform
+m_6_sadikul_neutral_1.wav,sadikul,m,S06,neutral,anger,False,Dummy Uniform
+m_4_joy_sadness_2.wav,joy,m,S04,sadness,neutral,False,Dummy Uniform
+f_6_wasima_happiness_2.wav,wasima,f,S06,happiness,disgust,False,Dummy Uniform
+m_10_sadikul_disgust_2.wav,sadikul,m,S10,disgust,surprise,False,Dummy Uniform
+f_4_chaity_anger_2.wav,chaity,f,S04,anger,surprise,False,Dummy Uniform
+f_10_chaity_neutral_3.wav,chaity,f,S10,neutral,sadness,False,Dummy Uniform
+f_1_chaity_surprise_2.wav,chaity,f,S01,surprise,surprise,True,Dummy Uniform
+m_6_sadikul_sadness_2.wav,sadikul,m,S06,sadness,fear,False,Dummy Uniform
+f_5_fariba_fear_1.wav,fariba,f,S05,fear,anger,False,Dummy Uniform
+m_5_arfat_surprise_2.wav,arfat,m,S05,surprise,surprise,True,Dummy Uniform
+m_4_sadikul_sadness_1.wav,sadikul,m,S04,sadness,surprise,False,Dummy Uniform
+f_8_wasima_sadness_1.wav,wasima,f,S08,sadness,disgust,False,Dummy Uniform
+f_6_wasima_disgust_2.wav,wasima,f,S06,disgust,disgust,True,Dummy Uniform
+m_4_sadikul_fear_3.wav,sadikul,m,S04,fear,happiness,False,Dummy Uniform
+f_9_fariba_neutral_1.wav,fariba,f,S09,neutral,neutral,True,Dummy Uniform
+f_5_chaity_surprise_2.wav,chaity,f,S05,surprise,fear,False,Dummy Uniform
+m_6_sadikul_happiness_1.wav,sadikul,m,S06,happiness,surprise,False,Dummy Uniform
+f_2_chaity_fear_2.wav,chaity,f,S02,fear,surprise,False,Dummy Uniform
+f_4_chaity_happiness_3.wav,chaity,f,S04,happiness,anger,False,Dummy Uniform
+f_5_fariba_fear_3.wav,fariba,f,S05,fear,happiness,False,Dummy Uniform
+m_6_sadikul_anger_2.wav,sadikul,m,S06,anger,neutral,False,Dummy Uniform
+f_6_wasima_sadness_2.wav,wasima,f,S06,sadness,happiness,False,Dummy Uniform
+m_8_sadikul_sadness_3.wav,sadikul,m,S08,sadness,sadness,True,Dummy Uniform
+m_1_arfat_surprise_2.wav,arfat,m,S01,surprise,neutral,False,Dummy Uniform
+m_5_joy_surprise_3.wav,joy,m,S05,surprise,surprise,True,Dummy Uniform
+m_2_joy_happiness_1.wav,joy,m,S02,happiness,surprise,False,Dummy Uniform
+m_9_arfat_sadness_1.wav,arfat,m,S09,sadness,neutral,False,Dummy Uniform
+f_4_chaity_neutral_2.wav,chaity,f,S04,neutral,surprise,False,Dummy Uniform
+f_2_fariba_anger_1.wav,fariba,f,S02,anger,fear,False,Dummy Uniform
+f_1_wasima_happiness_2.wav,wasima,f,S01,happiness,neutral,False,Dummy Uniform
+f_7_fariba_surprise_2.wav,fariba,f,S07,surprise,happiness,False,Dummy Uniform
+f_2_wasima_happiness_1.wav,wasima,f,S02,happiness,neutral,False,Dummy Uniform
+f_1_chaity_neutral_3.wav,chaity,f,S01,neutral,surprise,False,Dummy Uniform
+m_3_arfat_sadness_1.wav,arfat,m,S03,sadness,fear,False,Dummy Uniform
+f_3_wasima_fear_3.wav,wasima,f,S03,fear,fear,True,Dummy Uniform
+m_8_arfat_disgust_3.wav,arfat,m,S08,disgust,sadness,False,Dummy Uniform
+m_7_sadikul_disgust_2.wav,sadikul,m,S07,disgust,happiness,False,Dummy Uniform
+f_2_chaity_anger_3.wav,chaity,f,S02,anger,disgust,False,Dummy Uniform
+f_6_fariba_fear_3.wav,fariba,f,S06,fear,disgust,False,Dummy Uniform
+m_8_joy_sadness_3.wav,joy,m,S08,sadness,neutral,False,Dummy Uniform
+m_4_sadikul_surprise_2.wav,sadikul,m,S04,surprise,sadness,False,Dummy Uniform
+m_7_arfat_sadness_3.wav,arfat,m,S07,sadness,anger,False,Dummy Uniform
+m_9_sadikul_surprise_3.wav,sadikul,m,S09,surprise,neutral,False,Dummy Uniform
+m_9_sadikul_neutral_1.wav,sadikul,m,S09,neutral,sadness,False,Dummy Uniform
+f_5_fariba_surprise_3.wav,fariba,f,S05,surprise,happiness,False,Dummy Uniform
+f_6_chaity_happiness_3.wav,chaity,f,S06,happiness,happiness,True,Dummy Uniform
+m_9_sadikul_anger_3.wav,sadikul,m,S09,anger,happiness,False,Dummy Uniform
+m_5_sadikul_fear_2.wav,sadikul,m,S05,fear,happiness,False,Dummy Uniform
+m_10_arfat_anger_3.wav,arfat,m,S10,anger,happiness,False,Dummy Uniform
+m_10_joy_sadness_1.wav,joy,m,S10,sadness,sadness,True,Dummy Uniform
+f_10_wasima_fear_2.wav,wasima,f,S10,fear,sadness,False,Dummy Uniform
+m_6_sadikul_anger_1.wav,sadikul,m,S06,anger,fear,False,Dummy Uniform
+m_10_arfat_surprise_2.wav,arfat,m,S10,surprise,disgust,False,Dummy Uniform
+m_1_arfat_surprise_1.wav,arfat,m,S01,surprise,surprise,True,Dummy Uniform
+f_4_chaity_surprise_2.wav,chaity,f,S04,surprise,happiness,False,Dummy Uniform
+m_7_joy_fear_3.wav,joy,m,S07,fear,anger,False,Dummy Uniform
+m_8_joy_anger_1.wav,joy,m,S08,anger,surprise,False,Dummy Uniform
+m_1_arfat_disgust_2.wav,arfat,m,S01,disgust,sadness,False,Dummy Uniform
+m_2_sadikul_happiness_3.wav,sadikul,m,S02,happiness,anger,False,Dummy Uniform
+m_3_joy_disgust_3.wav,joy,m,S03,disgust,anger,False,Dummy Uniform
+m_10_joy_disgust_3.wav,joy,m,S10,disgust,anger,False,Dummy Uniform
+m_4_arfat_disgust_3.wav,arfat,m,S04,disgust,fear,False,Dummy Uniform
+f_3_fariba_sadness_1.wav,fariba,f,S03,sadness,sadness,True,Dummy Uniform
+m_9_sadikul_anger_1.wav,sadikul,m,S09,anger,anger,True,Dummy Uniform
+m_5_sadikul_neutral_1.wav,sadikul,m,S05,neutral,happiness,False,Dummy Uniform
+m_3_joy_neutral_3.wav,joy,m,S03,neutral,neutral,True,Dummy Uniform
+f_9_wasima_anger_1.wav,wasima,f,S09,anger,anger,True,Dummy Uniform
+f_10_fariba_neutral_1.wav,fariba,f,S10,neutral,fear,False,Dummy Uniform
+f_6_chaity_anger_1.wav,chaity,f,S06,anger,surprise,False,Dummy Uniform
+m_8_sadikul_sadness_2.wav,sadikul,m,S08,sadness,sadness,True,Dummy Uniform
+m_4_arfat_happiness_2.wav,arfat,m,S04,happiness,fear,False,Dummy Uniform
+m_4_joy_disgust_2.wav,joy,m,S04,disgust,anger,False,Dummy Uniform
+m_6_arfat_disgust_3.wav,arfat,m,S06,disgust,sadness,False,Dummy Uniform
+f_6_fariba_anger_1.wav,fariba,f,S06,anger,neutral,False,Dummy Uniform
+f_10_fariba_sadness_3.wav,fariba,f,S10,sadness,anger,False,Dummy Uniform
+f_7_wasima_surprise_3.wav,wasima,f,S07,surprise,fear,False,Dummy Uniform
+f_3_wasima_neutral_1.wav,wasima,f,S03,neutral,disgust,False,Dummy Uniform
+f_6_fariba_disgust_2.wav,fariba,f,S06,disgust,happiness,False,Dummy Uniform
+m_10_sadikul_happiness_3.wav,sadikul,m,S10,happiness,surprise,False,Dummy Uniform
+f_9_wasima_surprise_3.wav,wasima,f,S09,surprise,fear,False,Dummy Uniform
+m_1_arfat_happiness_1.wav,arfat,m,S01,happiness,sadness,False,Dummy Uniform
+f_10_fariba_fear_3.wav,fariba,f,S10,fear,anger,False,Dummy Uniform
+f_3_chaity_happiness_1.wav,chaity,f,S03,happiness,happiness,True,Dummy Uniform
+m_7_arfat_neutral_1.wav,arfat,m,S07,neutral,anger,False,Dummy Uniform
+m_10_arfat_fear_2.wav,arfat,m,S10,fear,sadness,False,Dummy Uniform
+m_1_sadikul_surprise_1.wav,sadikul,m,S01,surprise,anger,False,Dummy Uniform
+f_4_chaity_surprise_1.wav,chaity,f,S04,surprise,disgust,False,Dummy Uniform
+m_1_joy_anger_1.wav,joy,m,S01,anger,happiness,False,Dummy Uniform
+m_8_joy_surprise_3.wav,joy,m,S08,surprise,happiness,False,Dummy Uniform
+f_8_chaity_happiness_3.wav,chaity,f,S08,happiness,sadness,False,Dummy Uniform
+m_10_joy_neutral_2.wav,joy,m,S10,neutral,surprise,False,Dummy Uniform
+f_7_wasima_anger_3.wav,wasima,f,S07,anger,disgust,False,Dummy Uniform
+m_9_arfat_sadness_3.wav,arfat,m,S09,sadness,anger,False,Dummy Most Frequent
+f_6_fariba_fear_1.wav,fariba,f,S06,fear,anger,False,Dummy Most Frequent
+f_5_wasima_neutral_3.wav,wasima,f,S05,neutral,anger,False,Dummy Most Frequent
+f_7_chaity_neutral_3.wav,chaity,f,S07,neutral,anger,False,Dummy Most Frequent
+f_10_chaity_anger_2.wav,chaity,f,S10,anger,anger,True,Dummy Most Frequent
+m_9_arfat_disgust_1.wav,arfat,m,S09,disgust,anger,False,Dummy Most Frequent
+f_6_chaity_fear_3.wav,chaity,f,S06,fear,anger,False,Dummy Most Frequent
+m_1_joy_anger_2.wav,joy,m,S01,anger,anger,True,Dummy Most Frequent
+m_5_sadikul_happiness_1.wav,sadikul,m,S05,happiness,anger,False,Dummy Most Frequent
+f_5_wasima_disgust_2.wav,wasima,f,S05,disgust,anger,False,Dummy Most Frequent
+f_9_fariba_disgust_3.wav,fariba,f,S09,disgust,anger,False,Dummy Most Frequent
+f_9_fariba_happiness_2.wav,fariba,f,S09,happiness,anger,False,Dummy Most Frequent
+m_5_sadikul_fear_1.wav,sadikul,m,S05,fear,anger,False,Dummy Most Frequent
+f_7_chaity_fear_2.wav,chaity,f,S07,fear,anger,False,Dummy Most Frequent
+m_2_joy_sadness_1.wav,joy,m,S02,sadness,anger,False,Dummy Most Frequent
+f_6_chaity_sadness_1.wav,chaity,f,S06,sadness,anger,False,Dummy Most Frequent
+m_1_sadikul_fear_3.wav,sadikul,m,S01,fear,anger,False,Dummy Most Frequent
+f_8_fariba_happiness_1.wav,fariba,f,S08,happiness,anger,False,Dummy Most Frequent
+m_3_joy_surprise_2.wav,joy,m,S03,surprise,anger,False,Dummy Most Frequent
+m_3_arfat_disgust_1.wav,arfat,m,S03,disgust,anger,False,Dummy Most Frequent
+m_3_joy_happiness_3.wav,joy,m,S03,happiness,anger,False,Dummy Most Frequent
+m_6_joy_fear_3.wav,joy,m,S06,fear,anger,False,Dummy Most Frequent
+f_7_fariba_happiness_3.wav,fariba,f,S07,happiness,anger,False,Dummy Most Frequent
+m_3_sadikul_disgust_3.wav,sadikul,m,S03,disgust,anger,False,Dummy Most Frequent
+m_9_arfat_surprise_1.wav,arfat,m,S09,surprise,anger,False,Dummy Most Frequent
+m_2_joy_neutral_2.wav,joy,m,S02,neutral,anger,False,Dummy Most Frequent
+m_1_joy_fear_1.wav,joy,m,S01,fear,anger,False,Dummy Most Frequent
+f_6_wasima_fear_3.wav,wasima,f,S06,fear,anger,False,Dummy Most Frequent
+m_2_sadikul_anger_3.wav,sadikul,m,S02,anger,anger,True,Dummy Most Frequent
+m_5_joy_happiness_2.wav,joy,m,S05,happiness,anger,False,Dummy Most Frequent
+f_3_fariba_fear_2.wav,fariba,f,S03,fear,anger,False,Dummy Most Frequent
+m_4_sadikul_anger_3.wav,sadikul,m,S04,anger,anger,True,Dummy Most Frequent
+f_3_fariba_neutral_2.wav,fariba,f,S03,neutral,anger,False,Dummy Most Frequent
+m_7_sadikul_neutral_3.wav,sadikul,m,S07,neutral,anger,False,Dummy Most Frequent
+m_8_sadikul_happiness_3.wav,sadikul,m,S08,happiness,anger,False,Dummy Most Frequent
+m_7_sadikul_happiness_3.wav,sadikul,m,S07,happiness,anger,False,Dummy Most Frequent
+m_4_joy_anger_1.wav,joy,m,S04,anger,anger,True,Dummy Most Frequent
+f_5_chaity_neutral_2.wav,chaity,f,S05,neutral,anger,False,Dummy Most Frequent
+m_6_sadikul_disgust_2.wav,sadikul,m,S06,disgust,anger,False,Dummy Most Frequent
+f_4_wasima_sadness_2.wav,wasima,f,S04,sadness,anger,False,Dummy Most Frequent
+f_4_fariba_sadness_1.wav,fariba,f,S04,sadness,anger,False,Dummy Most Frequent
+f_8_fariba_neutral_3.wav,fariba,f,S08,neutral,anger,False,Dummy Most Frequent
+f_3_chaity_surprise_2.wav,chaity,f,S03,surprise,anger,False,Dummy Most Frequent
+m_8_joy_disgust_2.wav,joy,m,S08,disgust,anger,False,Dummy Most Frequent
+m_8_sadikul_disgust_1.wav,sadikul,m,S08,disgust,anger,False,Dummy Most Frequent
+f_2_chaity_sadness_3.wav,chaity,f,S02,sadness,anger,False,Dummy Most Frequent
+m_4_joy_anger_2.wav,joy,m,S04,anger,anger,True,Dummy Most Frequent
+f_3_fariba_sadness_3.wav,fariba,f,S03,sadness,anger,False,Dummy Most Frequent
+f_3_fariba_surprise_1.wav,fariba,f,S03,surprise,anger,False,Dummy Most Frequent
+m_1_joy_neutral_1.wav,joy,m,S01,neutral,anger,False,Dummy Most Frequent
+f_9_chaity_happiness_3.wav,chaity,f,S09,happiness,anger,False,Dummy Most Frequent
+m_4_joy_disgust_1.wav,joy,m,S04,disgust,anger,False,Dummy Most Frequent
+f_6_chaity_neutral_3.wav,chaity,f,S06,neutral,anger,False,Dummy Most Frequent
+f_7_wasima_fear_1.wav,wasima,f,S07,fear,anger,False,Dummy Most Frequent
+f_5_chaity_surprise_1.wav,chaity,f,S05,surprise,anger,False,Dummy Most Frequent
+m_2_arfat_surprise_3.wav,arfat,m,S02,surprise,anger,False,Dummy Most Frequent
+m_9_arfat_disgust_3.wav,arfat,m,S09,disgust,anger,False,Dummy Most Frequent
+m_3_joy_anger_2.wav,joy,m,S03,anger,anger,True,Dummy Most Frequent
+m_6_arfat_neutral_1.wav,arfat,m,S06,neutral,anger,False,Dummy Most Frequent
+f_5_wasima_disgust_1.wav,wasima,f,S05,disgust,anger,False,Dummy Most Frequent
+m_5_joy_disgust_1.wav,joy,m,S05,disgust,anger,False,Dummy Most Frequent
+m_7_joy_anger_2.wav,joy,m,S07,anger,anger,True,Dummy Most Frequent
+f_7_fariba_disgust_3.wav,fariba,f,S07,disgust,anger,False,Dummy Most Frequent
+m_2_sadikul_disgust_2.wav,sadikul,m,S02,disgust,anger,False,Dummy Most Frequent
+f_9_chaity_happiness_2.wav,chaity,f,S09,happiness,anger,False,Dummy Most Frequent
+f_7_chaity_anger_1.wav,chaity,f,S07,anger,anger,True,Dummy Most Frequent
+f_4_chaity_neutral_3.wav,chaity,f,S04,neutral,anger,False,Dummy Most Frequent
+f_2_chaity_happiness_1.wav,chaity,f,S02,happiness,anger,False,Dummy Most Frequent
+f_4_chaity_disgust_3.wav,chaity,f,S04,disgust,anger,False,Dummy Most Frequent
+f_8_chaity_anger_3.wav,chaity,f,S08,anger,anger,True,Dummy Most Frequent
+f_7_chaity_sadness_3.wav,chaity,f,S07,sadness,anger,False,Dummy Most Frequent
+f_6_fariba_anger_2.wav,fariba,f,S06,anger,anger,True,Dummy Most Frequent
+f_8_wasima_disgust_3.wav,wasima,f,S08,disgust,anger,False,Dummy Most Frequent
+f_5_wasima_fear_3.wav,wasima,f,S05,fear,anger,False,Dummy Most Frequent
+f_4_fariba_surprise_1.wav,fariba,f,S04,surprise,anger,False,Dummy Most Frequent
+f_9_wasima_anger_2.wav,wasima,f,S09,anger,anger,True,Dummy Most Frequent
+f_6_fariba_surprise_3.wav,fariba,f,S06,surprise,anger,False,Dummy Most Frequent
+f_10_wasima_happiness_3.wav,wasima,f,S10,happiness,anger,False,Dummy Most Frequent
+f_1_fariba_anger_3.wav,fariba,f,S01,anger,anger,True,Dummy Most Frequent
+m_2_arfat_neutral_2.wav,arfat,m,S02,neutral,anger,False,Dummy Most Frequent
+f_9_fariba_fear_2.wav,fariba,f,S09,fear,anger,False,Dummy Most Frequent
+m_9_joy_sadness_2.wav,joy,m,S09,sadness,anger,False,Dummy Most Frequent
+m_3_sadikul_fear_2.wav,sadikul,m,S03,fear,anger,False,Dummy Most Frequent
+m_4_sadikul_neutral_1.wav,sadikul,m,S04,neutral,anger,False,Dummy Most Frequent
+m_6_arfat_disgust_1.wav,arfat,m,S06,disgust,anger,False,Dummy Most Frequent
+m_9_sadikul_surprise_1.wav,sadikul,m,S09,surprise,anger,False,Dummy Most Frequent
+m_3_joy_happiness_2.wav,joy,m,S03,happiness,anger,False,Dummy Most Frequent
+f_1_chaity_disgust_3.wav,chaity,f,S01,disgust,anger,False,Dummy Most Frequent
+f_4_fariba_happiness_3.wav,fariba,f,S04,happiness,anger,False,Dummy Most Frequent
+m_8_sadikul_anger_3.wav,sadikul,m,S08,anger,anger,True,Dummy Most Frequent
+m_1_sadikul_surprise_2.wav,sadikul,m,S01,surprise,anger,False,Dummy Most Frequent
+f_5_wasima_fear_2.wav,wasima,f,S05,fear,anger,False,Dummy Most Frequent
+f_3_wasima_sadness_3.wav,wasima,f,S03,sadness,anger,False,Dummy Most Frequent
+m_1_joy_surprise_2.wav,joy,m,S01,surprise,anger,False,Dummy Most Frequent
+f_9_chaity_neutral_2.wav,chaity,f,S09,neutral,anger,False,Dummy Most Frequent
+m_10_sadikul_fear_2.wav,sadikul,m,S10,fear,anger,False,Dummy Most Frequent
+f_8_chaity_surprise_2.wav,chaity,f,S08,surprise,anger,False,Dummy Most Frequent
+m_4_arfat_surprise_1.wav,arfat,m,S04,surprise,anger,False,Dummy Most Frequent
+f_8_chaity_neutral_3.wav,chaity,f,S08,neutral,anger,False,Dummy Most Frequent
+f_7_fariba_disgust_2.wav,fariba,f,S07,disgust,anger,False,Dummy Most Frequent
+f_10_chaity_neutral_1.wav,chaity,f,S10,neutral,anger,False,Dummy Most Frequent
+m_9_arfat_fear_3.wav,arfat,m,S09,fear,anger,False,Dummy Most Frequent
+m_9_arfat_sadness_2.wav,arfat,m,S09,sadness,anger,False,Dummy Most Frequent
+m_7_sadikul_disgust_1.wav,sadikul,m,S07,disgust,anger,False,Dummy Most Frequent
+f_5_fariba_neutral_3.wav,fariba,f,S05,neutral,anger,False,Dummy Most Frequent
+m_6_joy_anger_3.wav,joy,m,S06,anger,anger,True,Dummy Most Frequent
+m_10_joy_sadness_2.wav,joy,m,S10,sadness,anger,False,Dummy Most Frequent
+f_8_chaity_sadness_3.wav,chaity,f,S08,sadness,anger,False,Dummy Most Frequent
+m_4_sadikul_surprise_1.wav,sadikul,m,S04,surprise,anger,False,Dummy Most Frequent
+m_2_arfat_happiness_3.wav,arfat,m,S02,happiness,anger,False,Dummy Most Frequent
+m_2_joy_neutral_1.wav,joy,m,S02,neutral,anger,False,Dummy Most Frequent
+f_2_fariba_disgust_3.wav,fariba,f,S02,disgust,anger,False,Dummy Most Frequent
+m_2_sadikul_fear_1.wav,sadikul,m,S02,fear,anger,False,Dummy Most Frequent
+f_2_wasima_sadness_2.wav,wasima,f,S02,sadness,anger,False,Dummy Most Frequent
+f_5_wasima_disgust_3.wav,wasima,f,S05,disgust,anger,False,Dummy Most Frequent
+f_5_wasima_happiness_2.wav,wasima,f,S05,happiness,anger,False,Dummy Most Frequent
+m_5_sadikul_happiness_3.wav,sadikul,m,S05,happiness,anger,False,Dummy Most Frequent
+m_5_joy_happiness_3.wav,joy,m,S05,happiness,anger,False,Dummy Most Frequent
+m_4_sadikul_happiness_1.wav,sadikul,m,S04,happiness,anger,False,Dummy Most Frequent
+m_9_arfat_neutral_2.wav,arfat,m,S09,neutral,anger,False,Dummy Most Frequent
+m_5_arfat_sadness_1.wav,arfat,m,S05,sadness,anger,False,Dummy Most Frequent
+f_7_chaity_fear_3.wav,chaity,f,S07,fear,anger,False,Dummy Most Frequent
+m_3_arfat_neutral_1.wav,arfat,m,S03,neutral,anger,False,Dummy Most Frequent
+m_1_sadikul_anger_2.wav,sadikul,m,S01,anger,anger,True,Dummy Most Frequent
+f_10_chaity_disgust_2.wav,chaity,f,S10,disgust,anger,False,Dummy Most Frequent
+f_10_chaity_surprise_1.wav,chaity,f,S10,surprise,anger,False,Dummy Most Frequent
+f_5_wasima_happiness_1.wav,wasima,f,S05,happiness,anger,False,Dummy Most Frequent
+m_5_arfat_sadness_2.wav,arfat,m,S05,sadness,anger,False,Dummy Most Frequent
+m_1_arfat_anger_1.wav,arfat,m,S01,anger,anger,True,Dummy Most Frequent
+f_5_fariba_anger_1.wav,fariba,f,S05,anger,anger,True,Dummy Most Frequent
+f_5_wasima_anger_2.wav,wasima,f,S05,anger,anger,True,Dummy Most Frequent
+m_6_joy_sadness_3.wav,joy,m,S06,sadness,anger,False,Dummy Most Frequent
+m_6_sadikul_fear_3.wav,sadikul,m,S06,fear,anger,False,Dummy Most Frequent
+f_5_fariba_neutral_2.wav,fariba,f,S05,neutral,anger,False,Dummy Most Frequent
+m_5_joy_surprise_2.wav,joy,m,S05,surprise,anger,False,Dummy Most Frequent
+m_9_joy_anger_1.wav,joy,m,S09,anger,anger,True,Dummy Most Frequent
+f_5_fariba_anger_3.wav,fariba,f,S05,anger,anger,True,Dummy Most Frequent
+m_1_arfat_fear_2.wav,arfat,m,S01,fear,anger,False,Dummy Most Frequent
+m_9_sadikul_neutral_2.wav,sadikul,m,S09,neutral,anger,False,Dummy Most Frequent
+m_6_arfat_happiness_3.wav,arfat,m,S06,happiness,anger,False,Dummy Most Frequent
+f_10_fariba_sadness_1.wav,fariba,f,S10,sadness,anger,False,Dummy Most Frequent
+f_1_fariba_fear_3.wav,fariba,f,S01,fear,anger,False,Dummy Most Frequent
+f_4_chaity_disgust_2.wav,chaity,f,S04,disgust,anger,False,Dummy Most Frequent
+m_3_arfat_surprise_3.wav,arfat,m,S03,surprise,anger,False,Dummy Most Frequent
+m_2_joy_sadness_2.wav,joy,m,S02,sadness,anger,False,Dummy Most Frequent
+m_5_sadikul_fear_3.wav,sadikul,m,S05,fear,anger,False,Dummy Most Frequent
+f_2_fariba_surprise_2.wav,fariba,f,S02,surprise,anger,False,Dummy Most Frequent
+m_3_joy_sadness_1.wav,joy,m,S03,sadness,anger,False,Dummy Most Frequent
+m_2_joy_happiness_2.wav,joy,m,S02,happiness,anger,False,Dummy Most Frequent
+m_10_arfat_neutral_2.wav,arfat,m,S10,neutral,anger,False,Dummy Most Frequent
+m_1_sadikul_anger_3.wav,sadikul,m,S01,anger,anger,True,Dummy Most Frequent
+m_4_sadikul_sadness_2.wav,sadikul,m,S04,sadness,anger,False,Dummy Most Frequent
+f_7_wasima_neutral_3.wav,wasima,f,S07,neutral,anger,False,Dummy Most Frequent
+f_4_fariba_surprise_2.wav,fariba,f,S04,surprise,anger,False,Dummy Most Frequent
+f_10_fariba_fear_2.wav,fariba,f,S10,fear,anger,False,Dummy Most Frequent
+f_7_wasima_sadness_1.wav,wasima,f,S07,sadness,anger,False,Dummy Most Frequent
+m_8_arfat_fear_3.wav,arfat,m,S08,fear,anger,False,Dummy Most Frequent
+m_9_arfat_fear_2.wav,arfat,m,S09,fear,anger,False,Dummy Most Frequent
+m_2_joy_disgust_2.wav,joy,m,S02,disgust,anger,False,Dummy Most Frequent
+m_2_arfat_happiness_1.wav,arfat,m,S02,happiness,anger,False,Dummy Most Frequent
+m_6_sadikul_neutral_1.wav,sadikul,m,S06,neutral,anger,False,Dummy Most Frequent
+m_4_joy_sadness_2.wav,joy,m,S04,sadness,anger,False,Dummy Most Frequent
+f_6_wasima_happiness_2.wav,wasima,f,S06,happiness,anger,False,Dummy Most Frequent
+m_10_sadikul_disgust_2.wav,sadikul,m,S10,disgust,anger,False,Dummy Most Frequent
+f_4_chaity_anger_2.wav,chaity,f,S04,anger,anger,True,Dummy Most Frequent
+f_10_chaity_neutral_3.wav,chaity,f,S10,neutral,anger,False,Dummy Most Frequent
+f_1_chaity_surprise_2.wav,chaity,f,S01,surprise,anger,False,Dummy Most Frequent
+m_6_sadikul_sadness_2.wav,sadikul,m,S06,sadness,anger,False,Dummy Most Frequent
+f_5_fariba_fear_1.wav,fariba,f,S05,fear,anger,False,Dummy Most Frequent
+m_5_arfat_surprise_2.wav,arfat,m,S05,surprise,anger,False,Dummy Most Frequent
+m_4_sadikul_sadness_1.wav,sadikul,m,S04,sadness,anger,False,Dummy Most Frequent
+f_8_wasima_sadness_1.wav,wasima,f,S08,sadness,anger,False,Dummy Most Frequent
+f_6_wasima_disgust_2.wav,wasima,f,S06,disgust,anger,False,Dummy Most Frequent
+m_4_sadikul_fear_3.wav,sadikul,m,S04,fear,anger,False,Dummy Most Frequent
+f_9_fariba_neutral_1.wav,fariba,f,S09,neutral,anger,False,Dummy Most Frequent
+f_5_chaity_surprise_2.wav,chaity,f,S05,surprise,anger,False,Dummy Most Frequent
+m_6_sadikul_happiness_1.wav,sadikul,m,S06,happiness,anger,False,Dummy Most Frequent
+f_2_chaity_fear_2.wav,chaity,f,S02,fear,anger,False,Dummy Most Frequent
+f_4_chaity_happiness_3.wav,chaity,f,S04,happiness,anger,False,Dummy Most Frequent
+f_5_fariba_fear_3.wav,fariba,f,S05,fear,anger,False,Dummy Most Frequent
+m_6_sadikul_anger_2.wav,sadikul,m,S06,anger,anger,True,Dummy Most Frequent
+f_6_wasima_sadness_2.wav,wasima,f,S06,sadness,anger,False,Dummy Most Frequent
+m_8_sadikul_sadness_3.wav,sadikul,m,S08,sadness,anger,False,Dummy Most Frequent
+m_1_arfat_surprise_2.wav,arfat,m,S01,surprise,anger,False,Dummy Most Frequent
+m_5_joy_surprise_3.wav,joy,m,S05,surprise,anger,False,Dummy Most Frequent
+m_2_joy_happiness_1.wav,joy,m,S02,happiness,anger,False,Dummy Most Frequent
+m_9_arfat_sadness_1.wav,arfat,m,S09,sadness,anger,False,Dummy Most Frequent
+f_4_chaity_neutral_2.wav,chaity,f,S04,neutral,anger,False,Dummy Most Frequent
+f_2_fariba_anger_1.wav,fariba,f,S02,anger,anger,True,Dummy Most Frequent
+f_1_wasima_happiness_2.wav,wasima,f,S01,happiness,anger,False,Dummy Most Frequent
+f_7_fariba_surprise_2.wav,fariba,f,S07,surprise,anger,False,Dummy Most Frequent
+f_2_wasima_happiness_1.wav,wasima,f,S02,happiness,anger,False,Dummy Most Frequent
+f_1_chaity_neutral_3.wav,chaity,f,S01,neutral,anger,False,Dummy Most Frequent
+m_3_arfat_sadness_1.wav,arfat,m,S03,sadness,anger,False,Dummy Most Frequent
+f_3_wasima_fear_3.wav,wasima,f,S03,fear,anger,False,Dummy Most Frequent
+m_8_arfat_disgust_3.wav,arfat,m,S08,disgust,anger,False,Dummy Most Frequent
+m_7_sadikul_disgust_2.wav,sadikul,m,S07,disgust,anger,False,Dummy Most Frequent
+f_2_chaity_anger_3.wav,chaity,f,S02,anger,anger,True,Dummy Most Frequent
+f_6_fariba_fear_3.wav,fariba,f,S06,fear,anger,False,Dummy Most Frequent
+m_8_joy_sadness_3.wav,joy,m,S08,sadness,anger,False,Dummy Most Frequent
+m_4_sadikul_surprise_2.wav,sadikul,m,S04,surprise,anger,False,Dummy Most Frequent
+m_7_arfat_sadness_3.wav,arfat,m,S07,sadness,anger,False,Dummy Most Frequent
+m_9_sadikul_surprise_3.wav,sadikul,m,S09,surprise,anger,False,Dummy Most Frequent
+m_9_sadikul_neutral_1.wav,sadikul,m,S09,neutral,anger,False,Dummy Most Frequent
+f_5_fariba_surprise_3.wav,fariba,f,S05,surprise,anger,False,Dummy Most Frequent
+f_6_chaity_happiness_3.wav,chaity,f,S06,happiness,anger,False,Dummy Most Frequent
+m_9_sadikul_anger_3.wav,sadikul,m,S09,anger,anger,True,Dummy Most Frequent
+m_5_sadikul_fear_2.wav,sadikul,m,S05,fear,anger,False,Dummy Most Frequent
+m_10_arfat_anger_3.wav,arfat,m,S10,anger,anger,True,Dummy Most Frequent
+m_10_joy_sadness_1.wav,joy,m,S10,sadness,anger,False,Dummy Most Frequent
+f_10_wasima_fear_2.wav,wasima,f,S10,fear,anger,False,Dummy Most Frequent
+m_6_sadikul_anger_1.wav,sadikul,m,S06,anger,anger,True,Dummy Most Frequent
+m_10_arfat_surprise_2.wav,arfat,m,S10,surprise,anger,False,Dummy Most Frequent
+m_1_arfat_surprise_1.wav,arfat,m,S01,surprise,anger,False,Dummy Most Frequent
+f_4_chaity_surprise_2.wav,chaity,f,S04,surprise,anger,False,Dummy Most Frequent
+m_7_joy_fear_3.wav,joy,m,S07,fear,anger,False,Dummy Most Frequent
+m_8_joy_anger_1.wav,joy,m,S08,anger,anger,True,Dummy Most Frequent
+m_1_arfat_disgust_2.wav,arfat,m,S01,disgust,anger,False,Dummy Most Frequent
+m_2_sadikul_happiness_3.wav,sadikul,m,S02,happiness,anger,False,Dummy Most Frequent
+m_3_joy_disgust_3.wav,joy,m,S03,disgust,anger,False,Dummy Most Frequent
+m_10_joy_disgust_3.wav,joy,m,S10,disgust,anger,False,Dummy Most Frequent
+m_4_arfat_disgust_3.wav,arfat,m,S04,disgust,anger,False,Dummy Most Frequent
+f_3_fariba_sadness_1.wav,fariba,f,S03,sadness,anger,False,Dummy Most Frequent
+m_9_sadikul_anger_1.wav,sadikul,m,S09,anger,anger,True,Dummy Most Frequent
+m_5_sadikul_neutral_1.wav,sadikul,m,S05,neutral,anger,False,Dummy Most Frequent
+m_3_joy_neutral_3.wav,joy,m,S03,neutral,anger,False,Dummy Most Frequent
+f_9_wasima_anger_1.wav,wasima,f,S09,anger,anger,True,Dummy Most Frequent
+f_10_fariba_neutral_1.wav,fariba,f,S10,neutral,anger,False,Dummy Most Frequent
+f_6_chaity_anger_1.wav,chaity,f,S06,anger,anger,True,Dummy Most Frequent
+m_8_sadikul_sadness_2.wav,sadikul,m,S08,sadness,anger,False,Dummy Most Frequent
+m_4_arfat_happiness_2.wav,arfat,m,S04,happiness,anger,False,Dummy Most Frequent
+m_4_joy_disgust_2.wav,joy,m,S04,disgust,anger,False,Dummy Most Frequent
+m_6_arfat_disgust_3.wav,arfat,m,S06,disgust,anger,False,Dummy Most Frequent
+f_6_fariba_anger_1.wav,fariba,f,S06,anger,anger,True,Dummy Most Frequent
+f_10_fariba_sadness_3.wav,fariba,f,S10,sadness,anger,False,Dummy Most Frequent
+f_7_wasima_surprise_3.wav,wasima,f,S07,surprise,anger,False,Dummy Most Frequent
+f_3_wasima_neutral_1.wav,wasima,f,S03,neutral,anger,False,Dummy Most Frequent
+f_6_fariba_disgust_2.wav,fariba,f,S06,disgust,anger,False,Dummy Most Frequent
+m_10_sadikul_happiness_3.wav,sadikul,m,S10,happiness,anger,False,Dummy Most Frequent
+f_9_wasima_surprise_3.wav,wasima,f,S09,surprise,anger,False,Dummy Most Frequent
+m_1_arfat_happiness_1.wav,arfat,m,S01,happiness,anger,False,Dummy Most Frequent
+f_10_fariba_fear_3.wav,fariba,f,S10,fear,anger,False,Dummy Most Frequent
+f_3_chaity_happiness_1.wav,chaity,f,S03,happiness,anger,False,Dummy Most Frequent
+m_7_arfat_neutral_1.wav,arfat,m,S07,neutral,anger,False,Dummy Most Frequent
+m_10_arfat_fear_2.wav,arfat,m,S10,fear,anger,False,Dummy Most Frequent
+m_1_sadikul_surprise_1.wav,sadikul,m,S01,surprise,anger,False,Dummy Most Frequent
+f_4_chaity_surprise_1.wav,chaity,f,S04,surprise,anger,False,Dummy Most Frequent
+m_1_joy_anger_1.wav,joy,m,S01,anger,anger,True,Dummy Most Frequent
+m_8_joy_surprise_3.wav,joy,m,S08,surprise,anger,False,Dummy Most Frequent
+f_8_chaity_happiness_3.wav,chaity,f,S08,happiness,anger,False,Dummy Most Frequent
+m_10_joy_neutral_2.wav,joy,m,S10,neutral,anger,False,Dummy Most Frequent
+f_7_wasima_anger_3.wav,wasima,f,S07,anger,anger,True,Dummy Most Frequent

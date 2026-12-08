@@ -14,21 +14,21 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 METADATA_PATH = BASE_DIR / "dataset" / "metadata.csv"
 
-# Segmented speech-only audio
-AUDIO_DIR = BASE_DIR / "dataset" / "speech_only"
+# Combined segmented speech-only audio (840 + 420)
+AUDIO_DIR = BASE_DIR / "dataset" / "speech_only_all"
 
 FEATURE_DIR = BASE_DIR / "dataset" / "features"
 
-OUTPUT_PATH = FEATURE_DIR / "speech_only_acoustic_features.csv"
+OUTPUT_PATH = FEATURE_DIR / "speech_only_all_acoustic_features.csv"
 
-REPORT_PATH = FEATURE_DIR / "feature_extraction_report.csv"
+REPORT_PATH = FEATURE_DIR / "feature_extraction_all_report.csv"
 
 
 # ============================================================
 # CONFIGURATION
 # ============================================================
 
-EXPECTED_RECORDINGS = 840
+EXPECTED_RECORDINGS = 1260
 
 SAMPLE_RATE = 16000
 
@@ -160,7 +160,7 @@ def extract_features(audio_path, metadata_row):
     # --------------------------------------------------------
 
     zcr = librosa.feature.zero_crossing_rate(
-        y,
+        y=y,
         frame_length=N_FFT,
         hop_length=HOP_LENGTH
     )[0]
@@ -224,7 +224,7 @@ def main():
     print("=" * 60)
 
     # --------------------------------------------------------
-    # Check required files
+    # Check required files and directories
     # --------------------------------------------------------
 
     if not METADATA_PATH.exists():
@@ -242,7 +242,10 @@ def main():
         exist_ok=True
     )
 
+    # --------------------------------------------------------
     # Never overwrite existing outputs
+    # --------------------------------------------------------
+
     if OUTPUT_PATH.exists() or REPORT_PATH.exists():
 
         raise FileExistsError(
@@ -260,6 +263,25 @@ def main():
         encoding="utf-8-sig"
     )
 
+    required_columns = [
+        "filename",
+        "emotion",
+        "speaker_id",
+        "gender",
+        "sentence_id",
+        "take"
+    ]
+
+    missing_columns = [
+        col for col in required_columns
+        if col not in df.columns
+    ]
+
+    if missing_columns:
+        raise ValueError(
+            f"Missing metadata columns: {missing_columns}"
+        )
+
     if len(df) != EXPECTED_RECORDINGS:
 
         raise ValueError(
@@ -272,6 +294,42 @@ def main():
         raise ValueError(
             "Duplicate filenames found in metadata"
         )
+
+    # --------------------------------------------------------
+    # Validate metadata and audio folder together
+    # --------------------------------------------------------
+
+    expected_files = {
+        Path(str(filename)).stem + ".wav"
+        for filename in df["filename"]
+    }
+
+    actual_files = {
+        path.name
+        for path in AUDIO_DIR.glob("*.wav")
+    }
+
+    missing_files = expected_files - actual_files
+
+    extra_files = actual_files - expected_files
+
+    if missing_files:
+
+        raise FileNotFoundError(
+            f"Missing audio files: {len(missing_files)}"
+        )
+
+    if extra_files:
+
+        raise ValueError(
+            f"Unexpected audio files: {len(extra_files)}"
+        )
+
+    print("\nMetadata and audio validation: PASS")
+
+    print("Expected audio files:", len(expected_files))
+
+    print("Actual audio files:", len(actual_files))
 
     print(f"\nTotal recordings: {len(df)}")
 
@@ -378,6 +436,8 @@ def main():
 
     result_df = pd.DataFrame(results)
 
+    report_df = pd.DataFrame(report)
+
     # --------------------------------------------------------
     # Save feature CSV
     # --------------------------------------------------------
@@ -390,8 +450,6 @@ def main():
     # --------------------------------------------------------
     # Save extraction report
     # --------------------------------------------------------
-
-    report_df = pd.DataFrame(report)
 
     report_df.to_csv(
         REPORT_PATH,
@@ -431,6 +489,14 @@ def main():
     print("\nExtraction report saved to:")
 
     print(REPORT_PATH)
+
+    if successful == EXPECTED_RECORDINGS and failed == 0:
+
+        print("\nAll recordings processed successfully!")
+
+    else:
+
+        print("\nWARNING: Some recordings need attention.")
 
     print("\nFeature extraction completed.")
 

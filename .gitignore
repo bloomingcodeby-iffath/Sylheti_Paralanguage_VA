@@ -26,3 +26,18 @@ dataset/old_generated_data/
 
 # Backups
 *_backup/
+
+# Generated and processed audio recordings
+dataset/processed/*.wav
+dataset/speech_only/
+dataset/speech_only_new/
+dataset/speech_only_all/
+
+# Temporary and preview files
+*.tmp
+*.log
+# Temporary comparison previews
+*_preview.png
+
+# Temporary comparison previews
+*_preview.png

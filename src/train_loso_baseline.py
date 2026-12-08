@@ -29,7 +29,7 @@ DATA_PATH = (
     BASE_DIR
     / "dataset"
     / "features"
-    / "speech_only_acoustic_features.csv"
+    / "speech_only_all_acoustic_features.csv"
 )
 
 OUTPUT_DIR = (
@@ -37,10 +37,8 @@ OUTPUT_DIR = (
     / "dataset"
     / "features"
     / "model_results"
-    / "LOSO"
+    / "LOSO_6_speakers_1260"
 )
-
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 EMOTIONS = [
     "anger",
@@ -54,8 +52,10 @@ EMOTIONS = [
 
 EXPECTED_SPEAKERS = [
     "arfat",
+    "chaity",
     "fariba",
     "joy",
+    "sadikul",
     "wasima"
 ]
 
@@ -68,22 +68,42 @@ METADATA_COLUMNS = [
     "take"
 ]
 
+EXPECTED_RECORDINGS = 1260
+EXPECTED_SPEAKER_COUNT = 6
+RECORDINGS_PER_SPEAKER = 210
+RECORDINGS_PER_EMOTION = 180
+RECORDINGS_PER_SPEAKER_EMOTION = 30
 EXPECTED_FEATURE_COUNT = 34
+
+# Expected fold sizes:
+# 5 training speakers = 1050 recordings
+# 1 testing speaker = 210 recordings
+
+EXPECTED_TRAIN_SIZE = 1050
+EXPECTED_TEST_SIZE = 210
 
 # ==================================================
 # 2. LOAD DATASET
 # ==================================================
 
 print("=" * 65)
-print("SYLHETI EMOTION CLASSIFICATION - LOSO BASELINE")
+print("SYLHETI EMOTION CLASSIFICATION - 6 SPEAKER LOSO")
 print("=" * 65)
+
+if not DATA_PATH.exists():
+    raise FileNotFoundError(
+        f"Feature dataset not found: {DATA_PATH}"
+    )
 
 df = pd.read_csv(DATA_PATH)
 
-print("\nDataset loaded.")
+print("\nDataset loaded successfully.")
 print("Total recordings:", len(df))
+print("Total columns:", len(df.columns))
 
-# Check required columns
+# --------------------------------------------------
+# Required metadata columns
+# --------------------------------------------------
 
 missing_columns = [
     col for col in METADATA_COLUMNS
@@ -95,17 +115,22 @@ if missing_columns:
         f"Missing metadata columns: {missing_columns}"
     )
 
-# Check dataset size
+# --------------------------------------------------
+# Dataset size validation
+# --------------------------------------------------
 
-if len(df) != 840:
-    raise ValueError("Expected exactly 840 recordings.")
-
-# Check duplicate filenames
+if len(df) != EXPECTED_RECORDINGS:
+    raise ValueError(
+        f"Expected {EXPECTED_RECORDINGS} recordings, "
+        f"found {len(df)}."
+    )
 
 if df["filename"].duplicated().any():
     raise ValueError("Duplicate filenames detected.")
 
-# Check speakers and emotions
+# --------------------------------------------------
+# Speaker and emotion validation
+# --------------------------------------------------
 
 if set(df["speaker_id"].unique()) != set(EXPECTED_SPEAKERS):
     raise ValueError("Unexpected speaker IDs detected.")
@@ -113,12 +138,77 @@ if set(df["speaker_id"].unique()) != set(EXPECTED_SPEAKERS):
 if set(df["emotion"].unique()) != set(EMOTIONS):
     raise ValueError("Unexpected emotion labels detected.")
 
+speaker_counts = df["speaker_id"].value_counts()
+
+if not (speaker_counts == RECORDINGS_PER_SPEAKER).all():
+    raise ValueError("Incorrect recordings per speaker.")
+
+emotion_counts = df["emotion"].value_counts()
+
+if not (emotion_counts == RECORDINGS_PER_EMOTION).all():
+    raise ValueError("Incorrect recordings per emotion.")
+
+speaker_emotion_counts = (
+    df.groupby(["speaker_id", "emotion"])
+    .size()
+)
+
+if not (
+    speaker_emotion_counts
+    == RECORDINGS_PER_SPEAKER_EMOTION
+).all():
+    raise ValueError(
+        "Incorrect speaker-emotion distribution."
+    )
+
+# --------------------------------------------------
+# Gender consistency validation
+# --------------------------------------------------
+
+speaker_gender_counts = (
+    df.groupby("speaker_id")["gender"]
+    .nunique()
+)
+
+if not (speaker_gender_counts == 1).all():
+    raise ValueError(
+        "Inconsistent gender labels for a speaker."
+    )
+
+speaker_gender = (
+    df.groupby("speaker_id")["gender"]
+    .first()
+)
+
+if set(speaker_gender.unique()) != {"m", "f"}:
+    raise ValueError(
+        "Expected gender labels 'm' and 'f'."
+    )
+
+gender_distribution = speaker_gender.value_counts()
+
+if gender_distribution.to_dict() != {"m": 3, "f": 3}:
+    raise ValueError(
+        "Expected 3 male and 3 female speakers."
+    )
+
+print("\nDataset validation passed.")
+
+print("\nSpeaker distribution:")
+print(speaker_counts.sort_index().to_string())
+
+print("\nEmotion distribution:")
+print(emotion_counts.sort_index().to_string())
+
+print("\nGender distribution:")
+print(gender_distribution.to_string())
+
 # ==================================================
 # 3. SELECT ONLY ACOUSTIC FEATURES
 # ==================================================
 
-# Explicitly exclude all metadata columns.
-# sentence_id and take must NOT become model inputs.
+# All metadata columns are excluded.
+# sentence_id and take are NOT model inputs.
 
 feature_columns = [
     col for col in df.columns
@@ -136,13 +226,27 @@ X = df[feature_columns].copy()
 y = df["emotion"].copy()
 groups = df["speaker_id"].copy()
 
-# Check missing and infinite values
+# Missing values
 
 if X.isnull().any().any():
     raise ValueError("Missing feature values detected.")
 
+# Infinite values
+
 if not np.isfinite(X.to_numpy()).all():
     raise ValueError("Infinite feature values detected.")
+
+# Constant features
+
+constant_features = [
+    col for col in feature_columns
+    if X[col].nunique() <= 1
+]
+
+if constant_features:
+    raise ValueError(
+        f"Constant features detected: {constant_features}"
+    )
 
 print("\nFeature validation passed.")
 print("Acoustic features:", len(feature_columns))
@@ -182,7 +286,40 @@ models = {
 }
 
 # ==================================================
-# 5. LEAVE-ONE-SPEAKER-OUT
+# 5. PREPARE OUTPUT DIRECTORY
+# ==================================================
+
+OUTPUT_FILES = [
+    "loso_fold_metrics.csv",
+    "loso_per_class_report.csv",
+    "loso_predictions.csv",
+    "loso_model_summary.csv",
+    "loso_gender_summary.csv",
+    "confusion_matrix_svm.csv",
+    "confusion_matrix_random_forest.csv",
+    "confusion_matrix_dummy_uniform.csv",
+    "confusion_matrix_dummy_most_frequent.csv"
+]
+
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+existing_files = [
+    filename
+    for filename in OUTPUT_FILES
+    if (OUTPUT_DIR / filename).exists()
+]
+
+if existing_files:
+    raise FileExistsError(
+        "Previous LOSO result files already exist. "
+        "They will not be overwritten.\n"
+        f"Existing files: {existing_files}\n"
+        "To run a new experiment, change OUTPUT_DIR "
+        "to a new folder name."
+    )
+
+# ==================================================
+# 6. LEAVE-ONE-SPEAKER-OUT
 # ==================================================
 
 logo = LeaveOneGroupOut()
@@ -199,7 +336,7 @@ model_confusions = {
     for name in models
 }
 
-print("\nStarting LOSO evaluation...\n")
+print("\nStarting 6-speaker LOSO evaluation...\n")
 
 for fold_number, (train_idx, test_idx) in enumerate(
     logo.split(X, y, groups),
@@ -216,31 +353,91 @@ for fold_number, (train_idx, test_idx) in enumerate(
         groups.iloc[train_idx].unique()
     )
 
-    test_speaker = groups.iloc[test_idx].unique()
+    test_speakers = groups.iloc[test_idx].unique()
 
-    if len(test_speaker) != 1:
-        raise ValueError("Each fold must contain exactly one test speaker.")
+    if len(test_speakers) != 1:
+        raise ValueError(
+            "Each fold must contain exactly one test speaker."
+        )
 
-    test_speaker = test_speaker[0]
+    test_speaker = test_speakers[0]
 
-    # Verify no speaker leakage
+    # --------------------------------------------------
+    # Verify speaker independence
+    # --------------------------------------------------
 
     if test_speaker in train_speakers:
         raise ValueError("Speaker leakage detected!")
 
-    # Verify expected fold sizes
+    if len(train_speakers) != 5:
+        raise ValueError(
+            "Expected exactly 5 training speakers."
+        )
 
-    if len(train_idx) != 630 or len(test_idx) != 210:
-        raise ValueError("Unexpected train/test fold size.")
+    # --------------------------------------------------
+    # Verify fold sizes
+    # --------------------------------------------------
 
-    test_gender_values = df.iloc[test_idx]["gender"].unique()
+    if len(train_idx) != EXPECTED_TRAIN_SIZE:
+        raise ValueError(
+            f"Expected {EXPECTED_TRAIN_SIZE} training recordings, "
+            f"found {len(train_idx)}."
+        )
+
+    if len(test_idx) != EXPECTED_TEST_SIZE:
+        raise ValueError(
+            f"Expected {EXPECTED_TEST_SIZE} testing recordings, "
+            f"found {len(test_idx)}."
+        )
+
+    # --------------------------------------------------
+    # Verify test speaker gender
+    # --------------------------------------------------
+
+    test_gender_values = (
+        df.iloc[test_idx]["gender"].unique()
+    )
 
     if len(test_gender_values) != 1:
-        raise ValueError("Inconsistent gender for test speaker.")
+        raise ValueError(
+            "Inconsistent gender for test speaker."
+        )
 
     test_gender = test_gender_values[0]
 
-    print("=" * 65)
+    # --------------------------------------------------
+    # Verify emotion distribution
+    # --------------------------------------------------
+
+    if set(y_train.unique()) != set(EMOTIONS):
+        raise ValueError(
+            "Training fold is missing an emotion."
+        )
+
+    if set(y_test.unique()) != set(EMOTIONS):
+        raise ValueError(
+            "Test fold is missing an emotion."
+        )
+
+    train_emotion_counts = y_train.value_counts()
+
+    test_emotion_counts = y_test.value_counts()
+
+    if not (
+        train_emotion_counts == 150
+    ).all():
+        raise ValueError(
+            "Incorrect training emotion distribution."
+        )
+
+    if not (
+        test_emotion_counts == 30
+    ).all():
+        raise ValueError(
+            "Incorrect testing emotion distribution."
+        )
+
+    print("\n" + "=" * 65)
     print(f"FOLD {fold_number}: TEST SPEAKER = {test_speaker}")
     print("=" * 65)
 
@@ -249,16 +446,8 @@ for fold_number, (train_idx, test_idx) in enumerate(
     print("Testing recordings:", len(test_idx))
     print("Test speaker gender:", test_gender)
 
-    # Verify all seven classes in training and test
-
-    if set(y_train.unique()) != set(EMOTIONS):
-        raise ValueError("Training fold is missing an emotion.")
-
-    if set(y_test.unique()) != set(EMOTIONS):
-        raise ValueError("Test fold is missing an emotion.")
-
     # ==================================================
-    # 6. TRAIN AND EVALUATE EACH MODEL
+    # 7. TRAIN AND EVALUATE EACH MODEL
     # ==================================================
 
     for model_name, model in models.items():
@@ -267,7 +456,10 @@ for fold_number, (train_idx, test_idx) in enumerate(
 
         predictions = model.predict(X_test)
 
-        accuracy = accuracy_score(y_test, predictions)
+        accuracy = accuracy_score(
+            y_test,
+            predictions
+        )
 
         macro_f1 = f1_score(
             y_test,
@@ -302,7 +494,9 @@ for fold_number, (train_idx, test_idx) in enumerate(
             "weighted_f1": weighted_f1
         })
 
+        # --------------------------------------------------
         # Per-class performance
+        # --------------------------------------------------
 
         report = classification_report(
             y_test,
@@ -326,7 +520,9 @@ for fold_number, (train_idx, test_idx) in enumerate(
                 "support": report[emotion]["support"]
             })
 
-        # Confusion matrix
+        # --------------------------------------------------
+        # Pooled confusion matrix
+        # --------------------------------------------------
 
         cm = confusion_matrix(
             y_test,
@@ -336,7 +532,9 @@ for fold_number, (train_idx, test_idx) in enumerate(
 
         model_confusions[model_name] += cm
 
+        # --------------------------------------------------
         # Save individual predictions
+        # --------------------------------------------------
 
         for filename, actual, predicted in zip(
             df.iloc[test_idx]["filename"],
@@ -355,9 +553,8 @@ for fold_number, (train_idx, test_idx) in enumerate(
                 "correct": actual == predicted
             })
 
-
 # ==================================================
-# 7. SAVE FOLD RESULTS
+# 8. SAVE FOLD RESULTS
 # ==================================================
 
 results_df = pd.DataFrame(fold_results)
@@ -382,7 +579,7 @@ predictions_df.to_csv(
 )
 
 # ==================================================
-# 8. MEAN AND STANDARD DEVIATION
+# 9. MODEL SUMMARY: MEAN AND STANDARD DEVIATION
 # ==================================================
 
 summary = (
@@ -405,7 +602,7 @@ summary.to_csv(
 )
 
 # ==================================================
-# 9. GENDER-WISE ANALYSIS
+# 10. GENDER-WISE EXPLORATORY ANALYSIS
 # ==================================================
 
 gender_summary = (
@@ -428,7 +625,7 @@ gender_summary.to_csv(
 )
 
 # ==================================================
-# 10. SAVE POOLED CONFUSION MATRICES
+# 11. SAVE POOLED CONFUSION MATRICES
 # ==================================================
 
 for model_name, cm in model_confusions.items():
@@ -446,19 +643,25 @@ for model_name, cm in model_confusions.items():
     )
 
 # ==================================================
-# 11. FINAL REPORT
+# 12. FINAL REPORT
 # ==================================================
 
 print("\n")
 print("=" * 65)
-print("LOSO EXPERIMENT COMPLETED")
+print("6-SPEAKER LOSO EXPERIMENT COMPLETED")
 print("=" * 65)
 
 print("\nFOLD RESULTS:")
 
 print(
     results_df[
-        ["fold", "test_speaker", "model", "accuracy", "macro_f1"]
+        [
+            "fold",
+            "test_speaker",
+            "model",
+            "accuracy",
+            "macro_f1"
+        ]
     ].to_string(index=False)
 )
 
@@ -470,24 +673,30 @@ for _, row in summary.iterrows():
 
     print(
         f"Accuracy: "
-        f"{row['accuracy_mean']:.4f} ± {row['accuracy_std']:.4f}"
+        f"{row['accuracy_mean']:.4f} "
+        f"± {row['accuracy_std']:.4f}"
     )
 
     print(
         f"Macro-F1: "
-        f"{row['macro_f1_mean']:.4f} ± {row['macro_f1_std']:.4f}"
+        f"{row['macro_f1_mean']:.4f} "
+        f"± {row['macro_f1_std']:.4f}"
     )
 
     print(
         f"Weighted-F1: "
-        f"{row['weighted_f1_mean']:.4f} ± "
-        f"{row['weighted_f1_std']:.4f}"
+        f"{row['weighted_f1_mean']:.4f} "
+        f"± {row['weighted_f1_std']:.4f}"
     )
 
-print("\nGENDER-WISE RESULTS:")
+print("\nGENDER-WISE EXPLORATORY RESULTS:")
 print(gender_summary.to_string(index=False))
+
+print("\nTOTAL FOLDS:", results_df["fold"].nunique())
+print("TOTAL MODEL EVALUATIONS:", len(results_df))
+print("TOTAL PREDICTIONS:", len(predictions_df))
 
 print("\nSaved results in:")
 print(OUTPUT_DIR)
 
-print("\nOVERALL: LOSO BASELINE FINISHED")
+print("\nOVERALL: 6-SPEAKER LOSO BASELINE FINISHED")

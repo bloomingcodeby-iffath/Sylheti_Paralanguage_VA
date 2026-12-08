@@ -1,0 +1,6 @@
+fold,train_recordings,test_recordings,training_speakers,testing_speakers,common_speakers,common_sentence_ids,common_speaker_sentence_pairs
+1,1008,252,6,6,6,10,60
+2,1008,252,6,6,6,10,60
+3,1008,252,6,6,6,10,59
+4,1008,252,6,6,6,10,60
+5,1008,252,6,6,6,10,60

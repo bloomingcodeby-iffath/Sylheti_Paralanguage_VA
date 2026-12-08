@@ -1,0 +1,2 @@
+total_recordings,training_recordings,testing_recordings,train_test_ratio,random_state,training_speakers,testing_speakers,common_speakers,common_speaker_ids,common_sentence_ids,common_speaker_sentence_pairs,evaluation_type
+1260,1008,252,80:20,42,6,6,6,"[""arfat"", ""chaity"", ""fariba"", ""joy"", ""sadikul"", ""wasima""]",10,60,Speaker-dependent

@@ -12,7 +12,14 @@ OUTPUT_FILE = PROJECT_DIR / "dataset" / "metadata.csv"
 AUDIO_EXTENSIONS = {".m4a", ".mp3", ".mp4", ".wav", ".flac"}
 
 # Dataset configuration
-VALID_SPEAKERS = {"fariba", "wasima", "arfat", "joy"}
+VALID_SPEAKERS = {
+    "fariba",
+    "wasima",
+    "arfat",
+    "joy",
+    "chaity",
+    "sadikul",
+}
 
 VALID_EMOTIONS = {
     "anger",
@@ -26,9 +33,10 @@ VALID_EMOTIONS = {
 
 VALID_GENDERS = {"f", "m"}
 
-EXPECTED_TOTAL = 840
+EXPECTED_TOTAL = 1260
 EXPECTED_PER_SPEAKER = 210
-EXPECTED_PER_EMOTION = 120
+EXPECTED_PER_EMOTION = 180
+EXPECTED_PER_SPEAKER_EMOTION = 30
 
 columns = [
     "filename",
@@ -47,9 +55,14 @@ speaker_genders = defaultdict(set)
 if not RAW_DIR.exists():
     raise FileNotFoundError(f"Audio folder not found: {RAW_DIR}")
 
+# Include supported extensions and extensionless audio files
 audio_files = sorted(
     path for path in RAW_DIR.iterdir()
-    if path.is_file() and path.suffix.lower() in AUDIO_EXTENSIONS
+    if path.is_file()
+    and (
+        path.suffix.lower() in AUDIO_EXTENSIONS
+        or path.suffix == ""
+    )
 )
 
 # Check duplicate filenames and filename stems
@@ -87,12 +100,12 @@ for audio_path in audio_files:
         errors.append(f"Unknown speaker: {audio_path.name}")
         continue
 
-    if emotion not in VALID_EMOTIONS:
-        errors.append(f"Invalid emotion: {audio_path.name}")
-        continue
-
     if not sentence.isdigit() or not take.isdigit():
         errors.append(f"Sentence/take must be numeric: {audio_path.name}")
+        continue
+
+    if emotion not in VALID_EMOTIONS:
+        errors.append(f"Invalid emotion: {audio_path.name}")
         continue
 
     sentence_number = int(sentence)
@@ -118,12 +131,21 @@ for audio_path in audio_files:
         "take": take_number,
     })
 
-# Check gender consistency for each speaker
+# Check gender consistency
 for speaker, genders in speaker_genders.items():
     if len(genders) > 1:
         errors.append(
             f"Mixed gender prefixes for speaker '{speaker}': {sorted(genders)}"
         )
+
+# Count distributions
+speaker_counts = Counter(row["speaker_id"] for row in rows)
+emotion_counts = Counter(row["emotion"] for row in rows)
+
+speaker_emotion_counts = Counter(
+    (row["speaker_id"], row["emotion"])
+    for row in rows
+)
 
 # Check total count
 if len(audio_files) != EXPECTED_TOTAL:
@@ -132,28 +154,41 @@ if len(audio_files) != EXPECTED_TOTAL:
     )
 
 # Check speaker distribution
-speaker_counts = Counter(row["speaker_id"] for row in rows)
-
 for speaker in sorted(VALID_SPEAKERS):
     count = speaker_counts[speaker]
+
     if count != EXPECTED_PER_SPEAKER:
         errors.append(
-            f"Speaker {speaker}: expected {EXPECTED_PER_SPEAKER}, found {count}"
+            f"Speaker {speaker}: expected "
+            f"{EXPECTED_PER_SPEAKER}, found {count}"
         )
 
 # Check emotion distribution
-emotion_counts = Counter(row["emotion"] for row in rows)
-
 for emotion in sorted(VALID_EMOTIONS):
     count = emotion_counts[emotion]
+
     if count != EXPECTED_PER_EMOTION:
         errors.append(
-            f"Emotion {emotion}: expected {EXPECTED_PER_EMOTION}, found {count}"
+            f"Emotion {emotion}: expected "
+            f"{EXPECTED_PER_EMOTION}, found {count}"
         )
+
+# Check speaker-emotion distribution
+for speaker in sorted(VALID_SPEAKERS):
+    for emotion in sorted(VALID_EMOTIONS):
+
+        count = speaker_emotion_counts[(speaker, emotion)]
+
+        if count != EXPECTED_PER_SPEAKER_EMOTION:
+            errors.append(
+                f"{speaker} - {emotion}: expected "
+                f"{EXPECTED_PER_SPEAKER_EMOTION}, found {count}"
+            )
 
 # Print summary
 print("\nDATASET METADATA VALIDATION")
-print("=" * 40)
+print("=" * 45)
+
 print("Total audio files:", len(audio_files))
 print("Valid metadata rows:", len(rows))
 
@@ -165,6 +200,15 @@ print("\nEmotion distribution:")
 for emotion in sorted(VALID_EMOTIONS):
     print(f"{emotion}: {emotion_counts[emotion]}")
 
+print("\nSpeaker-emotion distribution:")
+for speaker in sorted(VALID_SPEAKERS):
+    print(f"\n{speaker}:")
+    for emotion in sorted(VALID_EMOTIONS):
+        print(
+            f"  {emotion}: "
+            f"{speaker_emotion_counts[(speaker, emotion)]}"
+        )
+
 print("\nValidation errors:", len(errors))
 
 if errors:
@@ -172,7 +216,8 @@ if errors:
     for error in errors:
         print("ERROR:", error)
 
-    print("\nMetadata CSV was NOT created.")
+    print("\nMetadata CSV was NOT created or overwritten.")
+
 else:
     rows.sort(key=lambda row: row["filename"].lower())
 
